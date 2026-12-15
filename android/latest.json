@@ -1,0 +1,248 @@
+{
+ "version": "1.0.32",
+ "nativeVersion": "1.0.32",
+ "date": "2026-12-15",
+ "notes": "",
+ "changes": [
+  {
+   "version": "1.0.32",
+   "date": "2026-12-15",
+   "items": [
+    "Updates now come from the internet: they work on any connection, also away from home"
+   ]
+  },
+  {
+   "version": "1.0.31",
+   "date": "2026-12-15",
+   "items": [
+    "Android 17: updates, the NAS and other PCs on the home network can be reached again. Android now asks once whether Lumora may use nearby devices: choose Allow",
+    "If it was not allowed, Lumora says so clearly and asks again when you press Check now"
+   ]
+  },
+  {
+   "version": "1.0.30",
+   "date": "2026-12-15",
+   "items": [
+    "Lumora now tells you when a model was read but cannot be shown properly, why, and offers a fix where there is one",
+    "Models from Meshy that are really ZIP packages with an .obj name open correctly instead of showing 1 triangle",
+    "3DS files with empty parts open again, and stand upright",
+    "ZIP, RAR, 7z and TAR archives open like folders in the file explorer, and models open straight from inside them",
+    "Hold a file (or right-click) for Open, Look inside, Extract, Copy, Move, Rename and Delete",
+    "Android: files with %, # or spaces in the name can be saved and unpacked",
+    "A network place that cannot be reached is no longer shown as an empty folder"
+   ]
+  },
+  {
+   "version": "1.0.29",
+   "date": "2026-12-15",
+   "items": [
+    "Crash reports reach the crash-logs folder on the NAS again, also from paired devices that have no sign-in",
+    "Settings shows when a crash report is still waiting to be copied, and why"
+   ]
+  },
+  {
+   "version": "1.0.28",
+   "date": "2026-12-15",
+   "items": [
+    "Paired devices open your PC, and the NAS your PC is signed in to, without a user name or password; devices that are not paired have to sign in",
+    "Windows: Lumora can start with Windows, start quietly in the system tray, and stay in the tray when you minimize or close it (Settings, General)",
+    "Fixed a crash after closing the Settings window while a pairing code was shown",
+    "Android: the crash window no longer comes back at every start; each crash is shown once"
+   ]
+  },
+  {
+   "version": "1.0.27",
+   "date": "2026-12-15",
+   "items": [
+    "Saving always asks before replacing a file, also while a slow folder is still loading",
+    "Phones: the start page fits the screen, and windows are tidier",
+    "From anywhere: pair this device once with your PC and open its models, and get app updates, on any internet connection (Settings, From anywhere)",
+    "Export window: choose the folder your file is saved to before the export starts; the app remembers it",
+    "3D print check and saving print files work again, also for very big scans",
+    "STL files saved for printing stand upright in the slicer",
+    "Phones: clearer tabs with names, windows in the middle, and the model stays visible when the phone is held sideways",
+    "Android: exports with your colour settings keep the full texture size, up to 16K, with much less memory",
+    "GLB and glTF exports always use the original textures, also when a model mixes big and small ones",
+    "Big textures of .gltf models are no longer upside down",
+    "Surface bumps of GLB models no longer turn inside out after undo, reset or changing the normal strength",
+    "The recent list no longer shows the same project twice",
+    "Fixed a crash in the update window",
+    "Exporting right after opening a big model now waits for its textures (before, the file could get a blank texture)",
+    "The texture size is never lowered by itself any more: the app always asks first, and No keeps the original size",
+    "Exports free memory by themselves when there is too little, and try again at the same texture size before asking you anything",
+    "When the update server cannot be reached, the app tries again by itself and says what to check"
+   ]
+  },
+  {
+   "version": "1.0.26",
+   "date": "2026-12-15",
+   "items": [
+    "Lumora 3D Pro for Windows: the same app on the PC, with updates, network places, projects and all export formats",
+    "Exact look exports now match the viewer for scans that carry colours on their points (they came out too dark)",
+    "Exact look exports: the empty parts of the texture are filled with the colours around them, so models keep their colour from far away",
+    "Exports use the full-size original textures for the exact look, not the smaller viewer copy",
+    "Exact look exports no longer look paler when opened in Lumora again",
+    "GLB export of big scans is much faster",
+    "A single .zip with a model inside opens again",
+    "OBJ exports at original size keep their textures (they could shrink to one pixel)",
+    "A newly opened model starts with neutral colour settings instead of those of the model before"
+   ]
+  },
+  {
+   "version": "1.0.25",
+   "date": "2026-12-15",
+   "items": [
+    "Measure: the trash button now clears the measurements on a finger tap too, and its tap area is bigger",
+    "Measure: the card lists every distance you measured"
+   ]
+  },
+  {
+   "version": "1.0.24",
+   "date": "2026-12-15",
+   "items": [
+    "Info: a Resolution line under Textures shows the size of every texture (the original size, also when a smaller copy is shown in the viewer)"
+   ]
+  },
+  {
+   "version": "1.0.23",
+   "date": "2026-12-15",
+   "items": [
+    "Stronger export booster: the screen drops to its slowest refresh rate during the export, so the chip's power and heat budget goes to the work instead of the display; it returns to normal afterwards",
+    "OBJ zip exports are faster: textures are stored in the zip as they are instead of being compressed a second time (same quality, same size)"
+   ]
+  },
+  {
+   "version": "1.0.22",
+   "date": "2026-12-15",
+   "items": [
+    "Windows such as Export no longer show a scroll bar; they still scroll with a swipe"
+   ]
+  },
+  {
+   "version": "1.0.21",
+   "date": "2026-12-15",
+   "items": [
+    "The export never lowers a texture size on its own any more: if there is too little free memory it asks first. Yes uses the smaller size, No keeps your chosen size",
+    "Cancel and Export (and the buttons of every other window) stay at the bottom; only the settings above them scroll"
+   ]
+  }
+ ],
+ "web": {
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.32/android/web/",
+  "files": {
+   "assets/arcWorker-FD-V3jAz.js": {
+    "sha256": "bce1a06f2ab1ee9477f4d5be014a5645d57fa62b914cb17011bcaa73bea74b67",
+    "size": 56351
+   },
+   "assets/basis_transcoder-o4Hde_L7.js": {
+    "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
+    "size": 57529
+   },
+   "assets/basis_transcoder-VXdx5NbI.wasm": {
+    "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a",
+    "size": 527333
+   },
+   "assets/draco_decoder-C32yEggz.wasm": {
+    "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2",
+    "size": 285747
+   },
+   "assets/draco_decoder-fzg4nYZr.js": {
+    "sha256": "30e4d486fa020737af10e3c56197693e5b904bdc05b8bfa5d7b06751dec6da04",
+    "size": 719410
+   },
+   "assets/draco_decoder-Z1_iN-Ht.wasm": {
+    "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+    "size": 192420
+   },
+   "assets/draco_wasm_wrapper-DxJM36Ib.js": {
+    "sha256": "e8049906ef3f8f75d3456c22a3f31bfdfe5b5b5bd09ccdec613b9e9a49d554d8",
+    "size": 58763
+   },
+   "assets/draco_wasm_wrapper-fZCQGLGb.js": {
+    "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "size": 58456
+   },
+   "assets/esm-Bf_qan5D.js": {
+    "sha256": "3dfa8f31aea92b0eb3c21f5af54db00ae84773915d885b2c3e43d108f57e8282",
+    "size": 331
+   },
+   "assets/index-B60UU-ZR.js": {
+    "sha256": "8276ae775ea76986cd00ad096d2fad2ff285d8c8eb6ada592e5fc51f26433261",
+    "size": 2042857
+   },
+   "assets/index-D5BCtsZB.css": {
+    "sha256": "5b8d36eafddb576558b8b9f30798feeb7e85db1cd809819af2895481d273d872",
+    "size": 57507
+   },
+   "assets/libarchive-DxGirPmi.wasm": {
+    "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
+    "size": 1002547
+   },
+   "assets/web-COq05hDy.js": {
+    "sha256": "af2a66ac772801d6af2b40723f2d1de0f1ca72a1885426fe9049537f13260fe9",
+    "size": 8438
+   },
+   "assets/web-yLv0N_do.js": {
+    "sha256": "dcbb4e7fde0338d82c576f4a8117e2ab7f5c8276801aabf776233a881b1852c4",
+    "size": 365
+   },
+   "icon-512.png": {
+    "sha256": "52371dc9634aab0a37ed9455b4296b6ae687b6bfccc59b433fa735a4c09df2ec",
+    "size": 84044
+   },
+   "index.html": {
+    "sha256": "8ec1aa3b4f2a1d43622f53a8fa702caff763054350850bd0cd1b0dbbc19654fe",
+    "size": 11140
+   },
+   "libs/basis/basis_transcoder.js": {
+    "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
+    "size": 57529
+   },
+   "libs/basis/basis_transcoder.wasm": {
+    "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a",
+    "size": 527333
+   },
+   "libs/basis/README.md": {
+    "sha256": "a578df416c1e0852e9c36a1cf91b4d28d91a251294f87ce610a3bc7ca4df15e0",
+    "size": 1388
+   },
+   "libs/draco/draco_decoder.js": {
+    "sha256": "30e4d486fa020737af10e3c56197693e5b904bdc05b8bfa5d7b06751dec6da04",
+    "size": 719410
+   },
+   "libs/draco/draco_decoder.wasm": {
+    "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2",
+    "size": 285747
+   },
+   "libs/draco/draco_wasm_wrapper.js": {
+    "sha256": "e8049906ef3f8f75d3456c22a3f31bfdfe5b5b5bd09ccdec613b9e9a49d554d8",
+    "size": 58763
+   },
+   "libs/draco/gltf/draco_decoder.js": {
+    "sha256": "8625489da79a805f4f2a7d511c3e52d8b4085608a9d2a4d5f4f9de5db0aea04f",
+    "size": 512465
+   },
+   "libs/draco/gltf/draco_decoder.wasm": {
+    "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+    "size": 192420
+   },
+   "libs/draco/gltf/draco_wasm_wrapper.js": {
+    "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "size": 58456
+   },
+   "libs/draco/README.md": {
+    "sha256": "839850a67c93f6b26d3cc038a45bd8289e3cfdf15531e69339e8eb1282b4eb76",
+    "size": 1395
+   },
+   "THIRD-PARTY-LICENSES.txt": {
+    "sha256": "d05aab53ae2e9788c78e664cbe4e4b49068690c84771cadef0bb00b957aad8f7",
+    "size": 108795
+   }
+  }
+ },
+ "apk": {
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.32/Lumora3DPro-1.0.32.apk",
+  "size": 11007761,
+  "sha256": "6834ff7b75f7460d348acfba7cbd6449422e04632cb2e50b5333aedcbb9b8ca7"
+ }
+}

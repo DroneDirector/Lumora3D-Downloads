@@ -1,0 +1,288 @@
+[
+  {
+    "version": "1.0.32",
+    "date": "2026-12-15",
+    "items": [
+      "Updates now come from the internet: they work on any connection, also away from home"
+    ]
+  },
+  {
+    "version": "1.0.31",
+    "date": "2026-12-15",
+    "items": [
+      "Android 17: updates, the NAS and other PCs on the home network can be reached again. Android now asks once whether Lumora may use nearby devices: choose Allow",
+      "If it was not allowed, Lumora says so clearly and asks again when you press Check now"
+    ]
+  },
+  {
+    "version": "1.0.30",
+    "date": "2026-12-15",
+    "items": [
+      "Lumora now tells you when a model was read but cannot be shown properly, why, and offers a fix where there is one",
+      "Models from Meshy that are really ZIP packages with an .obj name open correctly instead of showing 1 triangle",
+      "3DS files with empty parts open again, and stand upright",
+      "ZIP, RAR, 7z and TAR archives open like folders in the file explorer, and models open straight from inside them",
+      "Hold a file (or right-click) for Open, Look inside, Extract, Copy, Move, Rename and Delete",
+      "Android: files with %, # or spaces in the name can be saved and unpacked",
+      "A network place that cannot be reached is no longer shown as an empty folder"
+    ]
+  },
+  {
+    "version": "1.0.29",
+    "date": "2026-12-15",
+    "items": [
+      "Crash reports reach the crash-logs folder on the NAS again, also from paired devices that have no sign-in",
+      "Settings shows when a crash report is still waiting to be copied, and why"
+    ]
+  },
+  {
+    "version": "1.0.28",
+    "date": "2026-12-15",
+    "items": [
+      "Paired devices open your PC, and the NAS your PC is signed in to, without a user name or password; devices that are not paired have to sign in",
+      "Windows: Lumora can start with Windows, start quietly in the system tray, and stay in the tray when you minimize or close it (Settings, General)",
+      "Fixed a crash after closing the Settings window while a pairing code was shown",
+      "Android: the crash window no longer comes back at every start; each crash is shown once"
+    ]
+  },
+  {
+    "version": "1.0.27",
+    "date": "2026-12-15",
+    "items": [
+      "Saving always asks before replacing a file, also while a slow folder is still loading",
+      "Phones: the start page fits the screen, and windows are tidier",
+      "From anywhere: pair this device once with your PC and open its models, and get app updates, on any internet connection (Settings, From anywhere)",
+      "Export window: choose the folder your file is saved to before the export starts; the app remembers it",
+      "3D print check and saving print files work again, also for very big scans",
+      "STL files saved for printing stand upright in the slicer",
+      "Phones: clearer tabs with names, windows in the middle, and the model stays visible when the phone is held sideways",
+      "Android: exports with your colour settings keep the full texture size, up to 16K, with much less memory",
+      "GLB and glTF exports always use the original textures, also when a model mixes big and small ones",
+      "Big textures of .gltf models are no longer upside down",
+      "Surface bumps of GLB models no longer turn inside out after undo, reset or changing the normal strength",
+      "The recent list no longer shows the same project twice",
+      "Fixed a crash in the update window",
+      "Exporting right after opening a big model now waits for its textures (before, the file could get a blank texture)",
+      "The texture size is never lowered by itself any more: the app always asks first, and No keeps the original size",
+      "Exports free memory by themselves when there is too little, and try again at the same texture size before asking you anything",
+      "When the update server cannot be reached, the app tries again by itself and says what to check"
+    ]
+  },
+  {
+    "version": "1.0.26",
+    "date": "2026-12-15",
+    "items": [
+      "Lumora 3D Pro for Windows: the same app on the PC, with updates, network places, projects and all export formats",
+      "Exact look exports now match the viewer for scans that carry colours on their points (they came out too dark)",
+      "Exact look exports: the empty parts of the texture are filled with the colours around them, so models keep their colour from far away",
+      "Exports use the full-size original textures for the exact look, not the smaller viewer copy",
+      "Exact look exports no longer look paler when opened in Lumora again",
+      "GLB export of big scans is much faster",
+      "A single .zip with a model inside opens again",
+      "OBJ exports at original size keep their textures (they could shrink to one pixel)",
+      "A newly opened model starts with neutral colour settings instead of those of the model before"
+    ]
+  },
+  {
+    "version": "1.0.25",
+    "date": "2026-12-15",
+    "items": [
+      "Measure: the trash button now clears the measurements on a finger tap too, and its tap area is bigger",
+      "Measure: the card lists every distance you measured"
+    ]
+  },
+  {
+    "version": "1.0.24",
+    "date": "2026-12-15",
+    "items": [
+      "Info: a Resolution line under Textures shows the size of every texture (the original size, also when a smaller copy is shown in the viewer)"
+    ]
+  },
+  {
+    "version": "1.0.23",
+    "date": "2026-12-15",
+    "items": [
+      "Stronger export booster: the screen drops to its slowest refresh rate during the export, so the chip's power and heat budget goes to the work instead of the display; it returns to normal afterwards",
+      "OBJ zip exports are faster: textures are stored in the zip as they are instead of being compressed a second time (same quality, same size)"
+    ]
+  },
+  {
+    "version": "1.0.22",
+    "date": "2026-12-15",
+    "items": [
+      "Windows such as Export no longer show a scroll bar; they still scroll with a swipe"
+    ]
+  },
+  {
+    "version": "1.0.21",
+    "date": "2026-12-15",
+    "items": [
+      "The export never lowers a texture size on its own any more: if there is too little free memory it asks first. Yes uses the smaller size, No keeps your chosen size",
+      "Cancel and Export (and the buttons of every other window) stay at the bottom; only the settings above them scroll"
+    ]
+  },
+  {
+    "version": "1.0.20",
+    "date": "2026-12-15",
+    "items": [
+      "Exports no longer crash the app when the device runs short of memory: before each step the app checks the free memory and lowers the texture size just enough to fit (new switch 'Fit to free memory', on by default)",
+      "The big baked pictures are freed straight after an export, so a second export right after the first has its memory back",
+      "The crash log now records each export's settings, so a crash report shows what was being exported"
+    ]
+  },
+  {
+    "version": "1.0.19",
+    "date": "2026-12-15",
+    "items": [
+      "Export booster shows live numbers in the progress box: clock speed (and how much faster than before), how hard Lumora works the processor, and free memory gained, updated every second"
+    ]
+  },
+  {
+    "version": "1.0.18",
+    "date": "2026-12-15",
+    "items": [
+      "Export booster (on by default, switch in the Export window): like a game booster, the 3D view pauses, memory is freed and the device runs at full speed while exporting; on Android background apps are closed too",
+      "\"Export booster active\" shows in the export progress box while it runs"
+    ]
+  },
+  {
+    "version": "1.0.17",
+    "date": "2026-12-15",
+    "items": [
+      "16384 px export on Android, iPad and phones too: Bake quality 16384 px, and Texture size max 16384 px",
+      "If the device runs out of memory at that size, the look is baked at half the size instead of the export failing, and the app tells you"
+    ]
+  },
+  {
+    "version": "1.0.16",
+    "date": "2026-12-15",
+    "items": [
+      "Exports keep the full texture size: 8192 px textures come out at 8192 px, not 2048 or 4096",
+      "Exact-look export bakes from the original textures, never the smaller viewer copy, drawn in tiles so big sizes work on tablets too",
+      "Bake quality: new 16384 px choice for PCs"
+    ]
+  },
+  {
+    "version": "1.0.15",
+    "date": "2026-12-14",
+    "items": [
+      "Quit button (power icon) in the top bar and the More menu: closes the app completely. With unsaved changes it offers Save & quit, Quit without saving (autosave keeps a copy) or Cancel",
+      "Fixed: closing the app yourself, or for an update, could show a false \"closed unexpectedly\" crash report at the next start"
+    ]
+  },
+  {
+    "version": "1.0.14",
+    "date": "2026-12-14",
+    "items": [
+      "3D print: 76 printers from 18 brands now in the list (new: Flashforge, Sovol, Artillery, Snapmaker, AnkerMake, Raise3D, MakerBot, Phrozen, plus many more Bambu Lab, Prusa, Creality, Anycubic, Elegoo, Formlabs, QIDI, Voron and UltiMaker models)"
+    ]
+  },
+  {
+    "version": "1.0.13",
+    "date": "2026-12-14",
+    "items": [
+      "More menu: dark blue frosted glass buttons",
+      "While the More menu is open, the right panel and view cube step aside; they come back when it closes"
+    ]
+  },
+  {
+    "version": "1.0.12",
+    "date": "2026-12-14",
+    "items": [
+      "Dark blue frosted glass everywhere: top and bottom bars, start card, dialogs and Settings, menus, view-cube buttons and messages"
+    ]
+  },
+  {
+    "version": "1.0.11",
+    "date": "2026-12-14",
+    "items": [
+      "Full screen at the top: Android's clock and status icons are hidden (swipe down from the top to see them for a moment)"
+    ]
+  },
+  {
+    "version": "1.0.10",
+    "date": "2026-12-14",
+    "items": [
+      "Side panels are now dark blue frosted glass"
+    ]
+  },
+  {
+    "version": "1.0.9",
+    "date": "2026-12-14",
+    "items": [
+      "Side panels are now frosted glass: soft blur, milky frost and fine grain",
+      "Fixed: the glass blur was lost in the build, so panels never blurred on Android"
+    ]
+  },
+  {
+    "version": "1.0.8",
+    "date": "2026-12-14",
+    "items": [
+      "Original aero glass look back, with panels and bars at 80% opacity"
+    ]
+  },
+  {
+    "version": "1.0.7",
+    "date": "2026-12-14",
+    "items": [
+      "Export works again (it failed since 1.0.2 with a crash report)",
+      "Android no longer closes the app to free memory while a big model opens, saves or exports: the app keeps top priority during the work and for 1 minute after it",
+      "Big models (like a 215 MB GLB) export complete, instead of an empty file",
+      "Export of big scans: textures nobody changes are copied as the original files, full quality, without unpacking them in memory",
+      "Big textures that must be redrawn are never unpacked larger than the device can hold",
+      "Crash reports show the device's real memory (for example 6 GB instead of 4 GB)",
+      "Panels and bars are about 83% see-through, so the model shows behind them"
+    ]
+  },
+  {
+    "version": "1.0.6",
+    "date": "2026-12-14",
+    "items": [
+      "Big scans: only the files a model really uses are read from its folder (drone photos next to it are left alone)",
+      "Saving and opening projects on Android streams the files piece by piece, so big models no longer run out of memory",
+      "Projects always keep the original model and full-size textures, never the viewer's smaller copies",
+      "Max performance mode (Settings > General, on by default): closes background apps and keeps the screen on",
+      "Crash reports show the actions and model of the run that crashed; reinstalling no longer looks like a crash",
+      "Update history: see the last 3 updates and what a new update brings"
+    ]
+  },
+  {
+    "version": "1.0.5",
+    "date": "2026-12-14",
+    "items": [
+      "Installing an update closes the old app completely, so two versions never run at the same time"
+    ]
+  },
+  {
+    "version": "1.0.4",
+    "date": "2026-12-14",
+    "items": [
+      "The model fits and centres in the free space between the side panels on tablets"
+    ]
+  },
+  {
+    "version": "1.0.3",
+    "date": "2026-12-14",
+    "items": [
+      "Graphics levels Low, Medium, Normal, High and Ultra",
+      "Device monitor with memory, processor and frame rate, plus recommendations",
+      "Settings menu on the left; crash logs saved to the update server"
+    ]
+  },
+  {
+    "version": "1.0.2",
+    "date": "2026-12-14",
+    "items": [
+      "Crash window with Copy and Send to Pixel Norma",
+      "Proxy textures for very large textures, and a texture resolution option",
+      "Level on grid"
+    ]
+  },
+  {
+    "version": "1.0.1",
+    "date": "2026-12-14",
+    "items": [
+      "Lumora Link: browse your PC's drives on the home network without logging in"
+    ]
+  }
+]

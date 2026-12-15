@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#06142b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Lumora 3D Pro</title>
+  <script type="module" crossorigin src="./assets/index-B60UU-ZR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D5BCtsZB.css">
+</head>
+<body>
+<div class="blobs"><i></i><i></i><i></i></div>
+
+<!-- Splash screen -->
+<div id="splash">
+  <div class="splash-orb"><svg viewBox="0 0 100 100"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fe0ff"/><stop offset="1" stop-color="#2b6dff"/></linearGradient></defs><path d="M50 8 88 30v40L50 92 12 70V30z" fill="none" stroke="url(#sg)" stroke-width="5" stroke-linejoin="round"/><path d="M50 8v42m0 0 38-20M50 50 12 30M50 50v42" stroke="url(#sg)" stroke-width="3" opacity=".7"/><circle cx="50" cy="50" r="7" fill="#e9f7ff"/></svg></div>
+  <h1>Lumora <b>3D</b> <i class="pro">Pro</i></h1>
+  <p>See every model in its best light</p>
+  <div class="splash-bar"><i></i></div>
+  <small id="splash-ver"></small>
+  <small id="splash-copy" class="splash-copy"></small>
+</div>
+
+<header class="titlebar">
+  <div class="brand"><span class="logo"></span>Lumora <b>3D</b> <i class="pro">Pro</i></div>
+  <div class="tb-group">
+    <button class="btn" id="b-open" title="Open model, folder, ZIP or project (Ctrl+O)"><span class="ic" data-i="open"></span><span class="lbl">Open</span></button>
+    <button class="ibtn" id="b-net" title="Browse the network (NAS, other PCs)"><span class="ic" data-i="network"></span></button>
+    <button class="ibtn" id="b-save" title="Save project (Ctrl+S)"><span class="ic" data-i="save"></span></button>
+    <button class="btn ghost" id="b-export" title="Export (Ctrl+E)"><span class="ic" data-i="export"></span><span class="lbl">Export</span></button>
+    <button class="ibtn" id="b-print" title="3D print: check and send to printer (Ctrl+P)"><span class="ic" data-i="printer3d"></span></button>
+    <button class="ibtn" id="b-sign" title="Digital signature"><span class="ic" data-i="shield"></span></button>
+  </div>
+  <div class="tb-group">
+    <button class="ibtn" id="b-undo" title="Undo (Ctrl+Z)"><span class="ic" data-i="undo"></span></button>
+    <button class="ibtn" id="b-redo" title="Redo (Ctrl+Y)"><span class="ic" data-i="redo"></span></button>
+    <button class="ibtn" id="b-history" title="History"><span class="ic" data-i="history"></span></button>
+    <button class="ibtn" id="b-resetall" title="Reset everything"><span class="ic" data-i="revert"></span></button>
+  </div>
+  <div class="tb-group views">
+    <button class="ibtn" data-view="fit" title="Fit to view (F)"><span class="ic" data-i="fit"></span></button>
+    <button class="ibtn txt" data-view="front" title="Front (1)">F</button>
+    <button class="ibtn txt" data-view="back" title="Back (Ctrl+1)">B</button>
+    <button class="ibtn txt" data-view="left" title="Left (Ctrl+3)">L</button>
+    <button class="ibtn txt" data-view="right" title="Right (3)">R</button>
+    <button class="ibtn txt" data-view="top" title="Top (7)">T</button>
+    <button class="ibtn txt" data-view="bottom" title="Bottom (Ctrl+7)">Bo</button>
+    <button class="ibtn" id="b-views" title="All views: sides, edges and corners (V)"><span class="ic" data-i="cube"></span></button>
+    <button class="ibtn txt" id="b-ortho" title="Perspective / orthographic (5)">Persp</button>
+  </div>
+  <div class="tb-group">
+    <select id="s-display" title="Display mode">
+      <option value="shaded">Full model (everything)</option><option value="textured">Textures + effects</option><option value="unlit">Textures only (flat)</option>
+      <option value="clay">Gray box</option><option value="xray">See-through</option><option value="wireframe">Wireframe</option><option value="shadedwire">Full + wireframe</option>
+      <option value="normals">Normals</option><option value="uv">UV checker</option>
+    </select>
+    <button class="ibtn" id="b-measure" title="Measure distance (M)"><span class="ic" data-i="ruler"></span></button>
+    <button class="ibtn" id="b-section" title="Section cut (C)"><span class="ic" data-i="cut"></span></button>
+    <button class="ibtn" id="b-spin" title="Turntable (Space)"><span class="ic" data-i="spin"></span></button>
+    <button class="ibtn" id="b-shot" title="Screenshot (P)"><span class="ic" data-i="camera"></span></button>
+  </div>
+  <div class="tb-group">
+    <button class="ibtn" id="b-layout" title="Window layouts"><span class="ic" data-i="layout"></span></button>
+    <button class="ibtn" id="b-panels" title="Show / hide side panels (Tab)"><span class="ic" data-i="panels"></span></button>
+    <button class="ibtn" id="b-hideui" title="Hide all controls (H)"><span class="ic" data-i="hideui"></span></button>
+    <button class="ibtn" id="b-full" title="Full screen (F11)"><span class="ic" data-i="full"></span></button>
+    <button class="ibtn" id="b-settings" title="Settings and updates"><span class="ic" data-i="settings"></span><i class="dot hidden" id="upd-dot"></i></button>
+    <button class="ibtn" id="b-help" title="Help, shortcuts and about (?)"><span class="ic" data-i="help"></span></button>
+    <button class="ibtn" id="b-quit" title="Quit Lumora 3D Pro"><span class="ic" data-i="power"></span></button>
+  </div>
+  <div class="tb-drag"></div>
+</header>
+
+<main id="stage">
+  <canvas id="view"></canvas>
+  <div id="labels"></div>
+  <div id="welcome">
+    <div class="card welcome-card">
+      <div class="w-orb"><span class="ic big" data-i="cube"></span></div>
+      <h2>Open a 3D model</h2>
+      <p>Drop a file or folder here, or choose one. Textures in the same folder are found automatically.</p>
+      <div class="w-actions">
+        <button class="btn" id="w-open"><span class="ic" data-i="open"></span>Open model</button>
+        <button class="btn ghost" id="w-folder"><span class="ic" data-i="folder"></span>Open folder</button>
+        <button class="btn ghost" id="w-zip"><span class="ic" data-i="zip"></span>Open ZIP</button>
+        <button class="btn ghost" id="w-project"><span class="ic" data-i="star"></span>Open project</button>
+        <button class="btn ghost" id="w-net"><span class="ic" data-i="network"></span>Network</button>
+      </div>
+      <div class="formats" id="w-formats"></div>
+      <div id="autosave-card" class="hidden"></div>
+      <div id="recent"></div>
+    </div>
+  </div>
+  <div id="drop" class="hidden"><div class="card"><span class="ic big" data-i="open"></span><h2>Drop to open</h2></div></div>
+  <div id="progress" class="hidden"><div class="card"><div class="spinner"></div><div id="progress-badge" class="hidden"><span class="ic" data-i="bolt"></span> Export booster active</div><div id="progress-stats" class="hidden"></div><div id="progress-text">Loading…</div><div class="pbar"><i id="progress-bar"></i></div></div></div>
+  <div id="section-panel" class="float card hidden">
+    <div class="row"><span>Section cut</span>
+      <div class="seg" id="sec-axis"><button data-v="x">X</button><button data-v="y" class="on">Y</button><button data-v="z">Z</button></div>
+      <button class="ibtn" id="sec-flip" title="Flip side"><span class="ic" data-i="flip"></span></button></div>
+    <input type="range" class="slider" id="sec-pos" min="0" max="1" step="0.001" value="0.5">
+  </div>
+  <div id="measure-panel" class="float card hidden">
+    <div class="row"><span>Measure: tap two points on the model</span><button class="ibtn" id="m-clear" title="Clear"><span class="ic" data-i="trash"></span></button></div>
+    <div id="m-list"></div>
+  </div>
+  <div id="anim-panel" class="float card hidden">
+    <div class="row"><button class="ibtn" id="an-play"><span class="ic" data-i="play"></span></button>
+      <select id="an-clip"></select><label class="mini">Speed <input type="number" id="an-speed" value="1" step="0.1" min="0" max="10"></label></div>
+  </div>
+</main>
+
+<aside id="left" class="side">
+  <div class="side-head"><h3>Parts</h3><input type="search" id="part-filter" placeholder="Filter…"></div>
+  <div class="part-tools">
+    <button class="chip" id="p-showall" title="Show all parts">Show all</button>
+    <button class="chip" id="p-isolate" title="Show only selected (I)">Isolate</button>
+    <button class="chip" id="p-hide" title="Hide selected (H)">Hide</button>
+  </div>
+  <div id="tree"></div>
+</aside>
+
+<aside id="right" class="side">
+  <nav class="tabs" id="tabs">
+    <button data-tab="transform" class="on" title="Transform"><span class="ic" data-i="move"></span><em>Transform</em></button>
+    <button data-tab="material" title="Material"><span class="ic" data-i="palette"></span><em>Material</em></button>
+    <button data-tab="light" title="Light"><span class="ic" data-i="sun"></span><em>Light</em></button>
+    <button data-tab="effects" title="Effects"><span class="ic" data-i="sparkle"></span><em>Effects</em></button>
+    <button data-tab="view" title="View"><span class="ic" data-i="eye"></span><em>View</em></button>
+    <button data-tab="history" title="History"><span class="ic" data-i="history"></span><em>History</em></button>
+    <button data-tab="info" title="Info"><span class="ic" data-i="info"></span><em>Info</em></button>
+  </nav>
+  <div class="tab-body" id="tab-transform"></div>
+  <div class="tab-body hidden" id="tab-material"></div>
+  <div class="tab-body hidden" id="tab-light"></div>
+  <div class="tab-body hidden" id="tab-effects"></div>
+  <div class="tab-body hidden" id="tab-view"></div>
+  <div class="tab-body hidden" id="tab-history"></div>
+  <div class="tab-body hidden" id="tab-info"></div>
+</aside>
+
+<footer class="statusbar">
+  <span id="st-file">No model</span>
+  <span id="st-stats"></span>
+  <span id="st-warn" class="warn"></span>
+  <span class="grow"></span>
+  <span id="st-save"></span>
+  <span id="st-fps"></span>
+  <span id="st-copy" class="copy"></span>
+</footer>
+
+<div id="views-pop" class="pop hidden"></div>
+<div id="layout-pop" class="pop hidden"></div>
+<div id="more-pop" class="pop hidden"></div>
+<button id="show-ui" class="show-ui hidden" title="Show controls (H)"><span class="ic" data-i="eye"></span></button>
+<div id="modal" class="modal hidden"><div class="modal-box" id="modal-box"></div></div>
+<div id="toasts"></div>
+<input type="file" id="file-input" multiple hidden>
+<input type="file" id="folder-input" webkitdirectory multiple hidden>
+<input type="file" id="zip-input" accept=".zip,.rar,.7z,.tar,.tgz,.gz,.tbz2,.bz2,.txz,.xz,application/zip" hidden>
+<input type="file" id="project-input" accept=".lumora" hidden>
+<input type="file" id="hdr-input" accept=".hdr,.exr" hidden>
+</body>
+</html>

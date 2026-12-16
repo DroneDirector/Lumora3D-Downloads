@@ -1,9 +1,22 @@
 {
- "version": "1.0.32",
- "nativeVersion": "1.0.32",
- "date": "2026-12-15",
+ "version": "1.0.33",
+ "nativeVersion": "1.0.33",
+ "date": "2026-12-16",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.33",
+   "date": "2026-12-16",
+   "items": [
+    "Measuring shows what the numbers are: mm, cm, m, km, inches or feet. Choose the unit yourself or leave it on Automatic",
+    "New: measure an area. Tap the corners and read it in square metres (or cm², mm² and so on), with the length around it",
+    "Lumora reads the unit from the model file where the file has one, says so when it had to assume it, and lets you change it. Projects remember it",
+    "Measurements follow the model when you move, turn or scale it. Undo the last point, and thicker orange lines that show on light and dark models",
+    "The reset button of every single slider and switch works, also in Effects (blacks, whites, shadows, highlights and the rest)",
+    "On phones the settings step aside while you measure, so the whole model stays in reach",
+    "Fixed: a model opened after one you had scaled or turned was given the wrong size"
+   ]
+  },
   {
    "version": "1.0.32",
    "date": "2026-12-15",
@@ -117,18 +130,10 @@
    "items": [
     "Windows such as Export no longer show a scroll bar; they still scroll with a swipe"
    ]
-  },
-  {
-   "version": "1.0.21",
-   "date": "2026-12-15",
-   "items": [
-    "The export never lowers a texture size on its own any more: if there is too little free memory it asks first. Yes uses the smaller size, No keeps your chosen size",
-    "Cancel and Export (and the buttons of every other window) stay at the bottom; only the settings above them scroll"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.32/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.33/android/web/",
   "files": {
    "assets/arcWorker-FD-V3jAz.js": {
     "sha256": "bce1a06f2ab1ee9477f4d5be014a5645d57fa62b914cb17011bcaa73bea74b67",
@@ -162,28 +167,28 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-Bf_qan5D.js": {
-    "sha256": "3dfa8f31aea92b0eb3c21f5af54db00ae84773915d885b2c3e43d108f57e8282",
+   "assets/esm-DwI7mRvN.js": {
+    "sha256": "873c4ebda73f66c1ada6bd45fa21ba42358f9693b45f276a8879576929d55db3",
     "size": 331
    },
-   "assets/index-B60UU-ZR.js": {
-    "sha256": "8276ae775ea76986cd00ad096d2fad2ff285d8c8eb6ada592e5fc51f26433261",
-    "size": 2042857
+   "assets/index-Dzjk0I-K.js": {
+    "sha256": "4b3d44c2a7e06ef6fb2bb62016b3c207f3cf9d9ccf1af8efde3d86828637224f",
+    "size": 2071375
    },
-   "assets/index-D5BCtsZB.css": {
-    "sha256": "5b8d36eafddb576558b8b9f30798feeb7e85db1cd809819af2895481d273d872",
-    "size": 57507
+   "assets/index-RxiC2kEz.css": {
+    "sha256": "0779bc088bb4185ceda4667812efd4b58ebb130ea93e0810acbb27fae5174f47",
+    "size": 58329
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
     "size": 1002547
    },
-   "assets/web-COq05hDy.js": {
-    "sha256": "af2a66ac772801d6af2b40723f2d1de0f1ca72a1885426fe9049537f13260fe9",
+   "assets/web-CCsUfkQ5.js": {
+    "sha256": "0a0f349be1cbab20ef08b559e763954a4be5c1765a7abe34181fe2fa55c8d524",
     "size": 8438
    },
-   "assets/web-yLv0N_do.js": {
-    "sha256": "dcbb4e7fde0338d82c576f4a8117e2ab7f5c8276801aabf776233a881b1852c4",
+   "assets/web-DZUqduCk.js": {
+    "sha256": "158a9b6e42a61c40938f402b018d9d915719ae170550aa868293876f425765aa",
     "size": 365
    },
    "icon-512.png": {
@@ -191,8 +196,8 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "8ec1aa3b4f2a1d43622f53a8fa702caff763054350850bd0cd1b0dbbc19654fe",
-    "size": 11140
+    "sha256": "70a6a39045798977995841a54fdcf8fd32c72d701d53971697394d5402c8b0ed",
+    "size": 11590
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -241,8 +246,8 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.32/Lumora3DPro-1.0.32.apk",
-  "size": 11007761,
-  "sha256": "6834ff7b75f7460d348acfba7cbd6449422e04632cb2e50b5333aedcbb9b8ca7"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.33/Lumora3DPro-1.0.33.apk",
+  "size": 11017005,
+  "sha256": "2bfb5d5d6115f3eca0e09027387a05e7c10d5eff29badb4fb78e9b33b04a8eae"
  }
 }

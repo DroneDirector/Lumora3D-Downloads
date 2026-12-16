@@ -1,5 +1,18 @@
 [
   {
+    "version": "1.0.33",
+    "date": "2026-12-16",
+    "items": [
+      "Measuring shows what the numbers are: mm, cm, m, km, inches or feet. Choose the unit yourself or leave it on Automatic",
+      "New: measure an area. Tap the corners and read it in square metres (or cm², mm² and so on), with the length around it",
+      "Lumora reads the unit from the model file where the file has one, says so when it had to assume it, and lets you change it. Projects remember it",
+      "Measurements follow the model when you move, turn or scale it. Undo the last point, and thicker orange lines that show on light and dark models",
+      "The reset button of every single slider and switch works, also in Effects (blacks, whites, shadows, highlights and the rest)",
+      "On phones the settings step aside while you measure, so the whole model stays in reach",
+      "Fixed: a model opened after one you had scaled or turned was given the wrong size"
+    ]
+  },
+  {
     "version": "1.0.32",
     "date": "2026-12-15",
     "items": [

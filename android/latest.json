@@ -1,9 +1,96 @@
 {
- "version": "1.0.38",
- "nativeVersion": "1.0.38",
+ "version": "1.0.45",
+ "nativeVersion": "1.0.45",
  "date": "2026-12-16",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.45",
+   "date": "2026-12-16",
+   "items": [
+    "Very large OBJ, STL and PLY files are read piece by piece instead of all at once. Tested with files over 1 GB: up to 30 million triangles on Windows, 24 million on an Android tablet with 4 GB of memory",
+    "On Android the app asks first when a very large OBJ, STL or PLY model probably needs more memory than is free",
+    "Models far away from the zero point (map and survey data) are read without losing detail",
+    "PLY files with faces of any shape, colours per face and points only are read",
+    "Damaged or cut off files: what can be read is shown, and a note tells how much is missing"
+   ]
+  },
+  {
+   "version": "1.0.44",
+   "date": "2026-12-16",
+   "items": [
+    "Blender files (.blend) open directly, also compressed ones (checked with files from Blender 3.3 to 5.3). Blender itself is not needed",
+    "Parts keep their names, places and parents. Materials, packed pictures and pictures next to the file come along",
+    "Mirror, Array, Subdivision and Solidify modifiers are worked out. Other modifiers, curves and texts are named in the notes, so you know what to apply in Blender first",
+    "Real size: the units set in the Blender file are used"
+   ]
+  },
+  {
+   "version": "1.0.43",
+   "date": "2026-12-16",
+   "items": [
+    "New Aircraft section in Tools: choose the type (A319, A320, A321, Boeing 737-800 and MAX 8, ATR 72-600), or let the app read it from the file name",
+    "Real size: scale an aircraft by its real length or wingspan, and see whether the proportions match the real one",
+    "Flaps and ailerons are found and cut by themselves. Each one becomes its own part with a hinge at its front edge, ready to move",
+    "Follow the lines painted on the wing: the cuts move onto the painted panel lines. It also works for aircraft that are not in the list",
+    "Set the real length: measure a distance on any model, type how long it really is, and the whole model gets that size"
+   ]
+  },
+  {
+   "version": "1.0.42",
+   "date": "2026-12-16",
+   "items": [
+    "New Smart page in the Cut tool. Same colour: tap a door, window or panel and its outline is found along the painted lines",
+    "Flat area: tap a surface and everything that lies as flat becomes the choice, ready to be its own part",
+    "AI select: tap a part and the AI finds where it ends. Add or take away places with more taps. The AI is loaded once (45 MB), then works without internet, and your model never leaves the device",
+    "Painted lines: while you draw, the line jumps onto the lines painted on the model",
+    "Fit to edges: draw roughly, and the outline moves onto the painted edges",
+    "Copy to the other side: the same outline on the other half, for the second door, wing or engine",
+    "Settings, Files: remove the AI select files when you need the space"
+   ]
+  },
+  {
+   "version": "1.0.41",
+   "date": "2026-12-16",
+   "items": [
+    "New Brush in the Cut tool: paint the area you want as its own part. Round, square, triangle or diamond brush, by polygons or by vertices, also through the model with X-ray",
+    "Erase takes away what you painted too much, Move drags the whole choice to another place",
+    "Protect: paint places in red and the cut goes around them, with a clean closed edge",
+    "Edit border: open a finished part again, add what is missing and erase what does not belong",
+    "Join: make one part of several. Connect removes the closing faces between them and joins the corners on the seam",
+    "Turning point: set where a part turns, or draw a hinge line and turn it like a flap. The point is kept in projects and in GLB and GLTF files",
+    "A cut with a gap around a protected place now closes all its edges"
+   ]
+  },
+  {
+   "version": "1.0.40",
+   "date": "2026-12-16",
+   "items": [
+    "New Cut tool (Tools): draw a line on the model and it becomes its own part, cut exactly along the line",
+    "Draw with points, a curve, freehand, a rectangle, an ellipse, or the flap shape: two taps on the rear edge of a wing",
+    "The cut edges are closed on both sides, and the pictures on the model stay exactly where they were",
+    "Choose how deep: through everything, the nearest object, one wall or only the surface, with a start and a stop depth",
+    "The same cut on the other side in one go, a gap around the part, snapping to corners and edges, and straight lines in steps of 45°",
+    "Orange shows exactly what will be cut. Points can be moved, with a magnifier beside your finger",
+    "Cuts can be undone and redone, work on models with bones, and are kept in projects"
+   ]
+  },
+  {
+   "version": "1.0.39",
+   "date": "2026-12-16",
+   "items": [
+    "The file window shows a small picture of each model, in the list and in tiles. Bigger models get theirs when you open them. Switch it off in Settings, Files",
+    "The file window can be sorted by name, date, size or type from a menu, also in tiles and on the phone",
+    "Parts can be renamed: the Rename button, F2, or the part's own section in Transform",
+    "Save part: one chosen part becomes its own file, in every format",
+    "A bar shows how many parts are hidden, with Undo hide and Show all",
+    "New export format, STL per part: every part as its own STL file in one ZIP",
+    "Point clouds can be coloured by the file, by height or in one colour (View, Surfaces). What you see is also exported",
+    "Info has a load report: what was read, what was not found and how long it took. It can be copied",
+    "Fixed: models with animation or bones lost their movement in GLB and GLTF exports. They now keep it with the looks “Changed materials” and “Only material changes”",
+    "Fixed: on an upright phone the animation bar was behind the panel"
+   ]
+  },
   {
    "version": "1.0.38",
    "date": "2026-12-16",
@@ -60,96 +147,14 @@
     "Fixed: lights in exported files stood in the wrong place when the model was moved, turned or scaled",
     "Fixed: clicking or tapping a side, edge or corner of the view cube now turns the view to it"
    ]
-  },
-  {
-   "version": "1.0.33",
-   "date": "2026-12-16",
-   "items": [
-    "Measuring shows what the numbers are: mm, cm, m, km, inches or feet. Choose the unit yourself or leave it on Automatic",
-    "New: measure an area. Tap the corners and read it in square metres (or cm², mm² and so on), with the length around it",
-    "Vertexa 3D Pro reads the unit from the model file where the file has one, says so when it had to assume it, and lets you change it. Projects remember it",
-    "Measurements follow the model when you move, turn or scale it. Undo the last point, and thicker orange lines that show on light and dark models",
-    "The reset button of every single slider and switch works, also in Effects (blacks, whites, shadows, highlights and the rest)",
-    "On phones the settings step aside while you measure, so the whole model stays in reach",
-    "Fixed: a model opened after one you had scaled or turned was given the wrong size"
-   ]
-  },
-  {
-   "version": "1.0.32",
-   "date": "2026-12-15",
-   "items": [
-    "Updates now come from the internet: they work on any connection, also away from home"
-   ]
-  },
-  {
-   "version": "1.0.31",
-   "date": "2026-12-15",
-   "items": [
-    "Android 17: updates, the NAS and other PCs on the home network can be reached again. Android now asks once whether Vertexa 3D Pro may use nearby devices: choose Allow",
-    "If it was not allowed, Vertexa 3D Pro says so clearly and asks again when you press Check now"
-   ]
-  },
-  {
-   "version": "1.0.30",
-   "date": "2026-12-15",
-   "items": [
-    "Vertexa 3D Pro now tells you when a model was read but cannot be shown properly, why, and offers a fix where there is one",
-    "Models from Meshy that are really ZIP packages with an .obj name open correctly instead of showing 1 triangle",
-    "3DS files with empty parts open again, and stand upright",
-    "ZIP, RAR, 7z and TAR archives open like folders in the file explorer, and models open straight from inside them",
-    "Hold a file (or right-click) for Open, Look inside, Extract, Copy, Move, Rename and Delete",
-    "Android: files with %, # or spaces in the name can be saved and unpacked",
-    "A network place that cannot be reached is no longer shown as an empty folder"
-   ]
-  },
-  {
-   "version": "1.0.29",
-   "date": "2026-12-15",
-   "items": [
-    "Crash reports reach the crash-logs folder on the NAS again, also from paired devices that have no sign-in",
-    "Settings shows when a crash report is still waiting to be copied, and why"
-   ]
-  },
-  {
-   "version": "1.0.28",
-   "date": "2026-12-15",
-   "items": [
-    "Paired devices open your PC, and the NAS your PC is signed in to, without a user name or password; devices that are not paired have to sign in",
-    "Windows: Vertexa 3D Pro can start with Windows, start quietly in the system tray, and stay in the tray when you minimize or close it (Settings, General)",
-    "Fixed a crash after closing the Settings window while a pairing code was shown",
-    "Android: the crash window no longer comes back at every start; each crash is shown once"
-   ]
-  },
-  {
-   "version": "1.0.27",
-   "date": "2026-12-15",
-   "items": [
-    "Saving always asks before replacing a file, also while a slow folder is still loading",
-    "Phones: the start page fits the screen, and windows are tidier",
-    "From anywhere: pair this device once with your PC and open its models, and get app updates, on any internet connection (Settings, From anywhere)",
-    "Export window: choose the folder your file is saved to before the export starts; the app remembers it",
-    "3D print check and saving print files work again, also for very big scans",
-    "STL files saved for printing stand upright in the slicer",
-    "Phones: clearer tabs with names, windows in the middle, and the model stays visible when the phone is held sideways",
-    "Android: exports with your colour settings keep the full texture size, up to 16K, with much less memory",
-    "GLB and glTF exports always use the original textures, also when a model mixes big and small ones",
-    "Big textures of .gltf models are no longer upside down",
-    "Surface bumps of GLB models no longer turn inside out after undo, reset or changing the normal strength",
-    "The recent list no longer shows the same project twice",
-    "Fixed a crash in the update window",
-    "Exporting right after opening a big model now waits for its textures (before, the file could get a blank texture)",
-    "The texture size is never lowered by itself any more: the app always asks first, and No keeps the original size",
-    "Exports free memory by themselves when there is too little, and try again at the same texture size before asking you anything",
-    "When the update server cannot be reached, the app tries again by itself and says what to check"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.38/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.45/android/web/",
   "files": {
-   "assets/arcWorker-FD-V3jAz.js": {
-    "sha256": "bce1a06f2ab1ee9477f4d5be014a5645d57fa62b914cb17011bcaa73bea74b67",
-    "size": 56351
+   "assets/arcWorker-jEJ_HWvW.js": {
+    "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
+    "size": 56317
    },
    "assets/basis_transcoder-o4Hde_L7.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -179,37 +184,49 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-RJSzj9d6.js": {
-    "sha256": "4001b28325534f9897db50047443e332dbd7b606f9e9a2b1abace1cc2aa5d07d",
+   "assets/esm-Eo_64DfZ.js": {
+    "sha256": "5e757caebaffffd07c26be7207adf9e4f2fc075850a2602bba571c25f9207455",
     "size": 331
    },
-   "assets/index-BJxeXkAf.css": {
-    "sha256": "4a21297141e6f252246ad703e7ed428053489e08227ceb3145d665837c2b68be",
-    "size": 72804
+   "assets/index-Bb47gd85.js": {
+    "sha256": "b8c09a9b936a255c450ebe89ac4474e2a1745638f7cf74c6f0e41d183a681920",
+    "size": 2416311
    },
-   "assets/index-KzE84gZ2.js": {
-    "sha256": "905aaf8a2985b1f8bbdddf7598d4e40c4856da40da2384b9d54c7036d0cbeb8b",
-    "size": 2155499
+   "assets/index-BkpPI5XB.css": {
+    "sha256": "7ceee4cd37658483f404288cec1a931e79b6f0239442b17ed0fb3a1bbe4b6c6d",
+    "size": 76672
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
     "size": 1002547
    },
-   "assets/web-BpvWwweG.js": {
-    "sha256": "03b7d50d64d4489f97ad42ea5d587dfb1389a539c80c2355f8ed32c656febbc7",
+   "assets/ort-wasm-simd-threaded-qh98TCA_.wasm": {
+    "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
+    "size": 14848852
+   },
+   "assets/samWorker-z6YVMCg2.js": {
+    "sha256": "fe7d35a62a0a1272ff3813df299739ec72bc80ed05d02b2080aa7889f4f99fb0",
+    "size": 79113
+   },
+   "assets/web-DueDz7vd.js": {
+    "sha256": "2b15eb201111ba0041c234e4cd5443a9e60fef3337f592498d1db44155049fe2",
     "size": 8438
    },
-   "assets/web-C2rIAz65.js": {
-    "sha256": "a435092bc78bfa6662489be04f9f7b6f720a481045a8ee02a1826902ca9fc331",
+   "assets/web-DVQSqNPD.js": {
+    "sha256": "0c1117400931487e8be774f2a922a90707eedb4a1f8e0c6878b0328e63a380e3",
     "size": 365
+   },
+   "assets/__vite-browser-external-DFDygk8a.js": {
+    "sha256": "f53e17ab36a85348abc921608c777fad797736945733bf9adeda2a1562c5fc3f",
+    "size": 112
    },
    "icon-512.png": {
     "sha256": "52371dc9634aab0a37ed9455b4296b6ae687b6bfccc59b433fa735a4c09df2ec",
     "size": 84044
    },
    "index.html": {
-    "sha256": "144288ba5bfe049cc64cd6040b9b9d19454a31b91d41f258eefadc47bfb33c98",
-    "size": 12082
+    "sha256": "32cb1919a299ecbf2420c62f508d7c8d099309da1e0513a3459659863f3978b0",
+    "size": 12481
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -252,14 +269,14 @@
     "size": 1395
    },
    "THIRD-PARTY-LICENSES.txt": {
-    "sha256": "97d823fa471da1270389c216eb6ed5e5cca582891955ccd267f72edcf3bf8d2e",
-    "size": 108796
+    "sha256": "82273bbd3b769929376c629f917a919ce01ed09a83be1aade807018214fcf84b",
+    "size": 158705
    }
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.38/Vertexa3DPro-1.0.38.apk",
-  "size": 11051529,
-  "sha256": "774586a305f6abbd8c62b8b299d104b7efd4f307b0e683303be70265b56ce5ed"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.45/Vertexa3DPro-1.0.45.apk",
+  "size": 14992566,
+  "sha256": "187c536144c450838fc9b6c498eadd2b9fe7e8a0b454b4b1c8b63a2e1756419a"
  }
 }

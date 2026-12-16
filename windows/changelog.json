@@ -1,5 +1,92 @@
 [
   {
+    "version": "1.0.45",
+    "date": "2026-12-16",
+    "items": [
+      "Very large OBJ, STL and PLY files are read piece by piece instead of all at once. Tested with files over 1 GB: up to 30 million triangles on Windows, 24 million on an Android tablet with 4 GB of memory",
+      "On Android the app asks first when a very large OBJ, STL or PLY model probably needs more memory than is free",
+      "Models far away from the zero point (map and survey data) are read without losing detail",
+      "PLY files with faces of any shape, colours per face and points only are read",
+      "Damaged or cut off files: what can be read is shown, and a note tells how much is missing"
+    ]
+  },
+  {
+    "version": "1.0.44",
+    "date": "2026-12-16",
+    "items": [
+      "Blender files (.blend) open directly, also compressed ones (checked with files from Blender 3.3 to 5.3). Blender itself is not needed",
+      "Parts keep their names, places and parents. Materials, packed pictures and pictures next to the file come along",
+      "Mirror, Array, Subdivision and Solidify modifiers are worked out. Other modifiers, curves and texts are named in the notes, so you know what to apply in Blender first",
+      "Real size: the units set in the Blender file are used"
+    ]
+  },
+  {
+    "version": "1.0.43",
+    "date": "2026-12-16",
+    "items": [
+      "New Aircraft section in Tools: choose the type (A319, A320, A321, Boeing 737-800 and MAX 8, ATR 72-600), or let the app read it from the file name",
+      "Real size: scale an aircraft by its real length or wingspan, and see whether the proportions match the real one",
+      "Flaps and ailerons are found and cut by themselves. Each one becomes its own part with a hinge at its front edge, ready to move",
+      "Follow the lines painted on the wing: the cuts move onto the painted panel lines. It also works for aircraft that are not in the list",
+      "Set the real length: measure a distance on any model, type how long it really is, and the whole model gets that size"
+    ]
+  },
+  {
+    "version": "1.0.42",
+    "date": "2026-12-16",
+    "items": [
+      "New Smart page in the Cut tool. Same colour: tap a door, window or panel and its outline is found along the painted lines",
+      "Flat area: tap a surface and everything that lies as flat becomes the choice, ready to be its own part",
+      "AI select: tap a part and the AI finds where it ends. Add or take away places with more taps. The AI is loaded once (45 MB), then works without internet, and your model never leaves the device",
+      "Painted lines: while you draw, the line jumps onto the lines painted on the model",
+      "Fit to edges: draw roughly, and the outline moves onto the painted edges",
+      "Copy to the other side: the same outline on the other half, for the second door, wing or engine",
+      "Settings, Files: remove the AI select files when you need the space"
+    ]
+  },
+  {
+    "version": "1.0.41",
+    "date": "2026-12-16",
+    "items": [
+      "New Brush in the Cut tool: paint the area you want as its own part. Round, square, triangle or diamond brush, by polygons or by vertices, also through the model with X-ray",
+      "Erase takes away what you painted too much, Move drags the whole choice to another place",
+      "Protect: paint places in red and the cut goes around them, with a clean closed edge",
+      "Edit border: open a finished part again, add what is missing and erase what does not belong",
+      "Join: make one part of several. Connect removes the closing faces between them and joins the corners on the seam",
+      "Turning point: set where a part turns, or draw a hinge line and turn it like a flap. The point is kept in projects and in GLB and GLTF files",
+      "A cut with a gap around a protected place now closes all its edges"
+    ]
+  },
+  {
+    "version": "1.0.40",
+    "date": "2026-12-16",
+    "items": [
+      "New Cut tool (Tools): draw a line on the model and it becomes its own part, cut exactly along the line",
+      "Draw with points, a curve, freehand, a rectangle, an ellipse, or the flap shape: two taps on the rear edge of a wing",
+      "The cut edges are closed on both sides, and the pictures on the model stay exactly where they were",
+      "Choose how deep: through everything, the nearest object, one wall or only the surface, with a start and a stop depth",
+      "The same cut on the other side in one go, a gap around the part, snapping to corners and edges, and straight lines in steps of 45°",
+      "Orange shows exactly what will be cut. Points can be moved, with a magnifier beside your finger",
+      "Cuts can be undone and redone, work on models with bones, and are kept in projects"
+    ]
+  },
+  {
+    "version": "1.0.39",
+    "date": "2026-12-16",
+    "items": [
+      "The file window shows a small picture of each model, in the list and in tiles. Bigger models get theirs when you open them. Switch it off in Settings, Files",
+      "The file window can be sorted by name, date, size or type from a menu, also in tiles and on the phone",
+      "Parts can be renamed: the Rename button, F2, or the part's own section in Transform",
+      "Save part: one chosen part becomes its own file, in every format",
+      "A bar shows how many parts are hidden, with Undo hide and Show all",
+      "New export format, STL per part: every part as its own STL file in one ZIP",
+      "Point clouds can be coloured by the file, by height or in one colour (View, Surfaces). What you see is also exported",
+      "Info has a load report: what was read, what was not found and how long it took. It can be copied",
+      "Fixed: models with animation or bones lost their movement in GLB and GLTF exports. They now keep it with the looks “Changed materials” and “Only material changes”",
+      "Fixed: on an upright phone the animation bar was behind the panel"
+    ]
+  },
+  {
     "version": "1.0.38",
     "date": "2026-12-16",
     "items": [

@@ -10,8 +10,8 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <title>Vertexa 3D Pro</title>
-  <script type="module" crossorigin src="./assets/index-KzE84gZ2.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BJxeXkAf.css">
+  <script type="module" crossorigin src="./assets/index-Bb47gd85.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BkpPI5XB.css">
 </head>
 <body>
 <div class="blobs"><i></i><i></i><i></i></div>
@@ -108,6 +108,8 @@
       <button class="ibtn" id="sec-flip" title="Flip side"><span class="ic" data-i="flip"></span></button></div>
     <input type="range" class="slider" id="sec-pos" min="0" max="1" step="0.001" value="0.5">
   </div>
+  <canvas id="cut-lines"></canvas>
+  <div id="cut-panel" class="float card hidden"></div>
   <div id="measure-panel" class="float card hidden">
     <div class="row"><div class="seg" id="m-mode"><button data-v="dist" class="on">Distance</button><button data-v="area">Area</button><button data-v="angle">Angle</button></div><span class="grow"></span>
       <button class="btn small" id="m-done">Done</button><button class="ibtn" id="m-back" title="Undo the last point"><span class="ic" data-i="undo"></span></button><button class="ibtn" id="m-clear" title="Clear"><span class="ic" data-i="trash"></span></button></div>
@@ -119,6 +121,7 @@
     <div class="row"><button class="ibtn" id="an-play"><span class="ic" data-i="play"></span></button>
       <select id="an-clip"></select><label class="mini">Speed <input type="number" id="an-speed" value="1" step="0.1" min="0" max="10"></label></div>
   </div>
+  <div id="hidden-bar" class="float hidden"><span></span><button class="btn small ghost" id="hb-undo" title="Show what was hidden last">Undo hide</button><button class="btn small" id="hb-all">Show all</button></div>
 </main>
 
 <aside id="left" class="side">
@@ -126,7 +129,8 @@
   <div class="part-tools">
     <button class="chip" id="p-showall" title="Show all parts">Show all</button>
     <button class="chip" id="p-isolate" title="Show only selected (I)">Isolate</button>
-    <button class="chip" id="p-hide" title="Hide selected (H)">Hide</button>
+    <button class="chip" id="p-hide" title="Hide selected (Delete)">Hide</button>
+    <button class="chip" id="p-rename" title="Rename selected (F2)">Rename</button>
   </div>
   <div id="tree"></div>
 </aside>

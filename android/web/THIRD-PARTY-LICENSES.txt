@@ -1,4 +1,4 @@
-Lumora 3D Pro contains the open-source parts below, each under its own licence.
+Vertexa 3D Pro contains the open-source parts below, each under its own licence.
 
 ==============================================================================
 @capacitor/android 9.2.0   MIT

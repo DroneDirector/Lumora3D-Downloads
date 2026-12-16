@@ -1,9 +1,19 @@
 {
- "version": "1.0.37",
- "nativeVersion": "1.0.37",
+ "version": "1.0.38",
+ "nativeVersion": "1.0.38",
  "date": "2026-12-16",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.38",
+   "date": "2026-12-16",
+   "items": [
+    "The app is now called Vertexa 3D Pro, everywhere. Your settings, sign-ins and paired devices stay. New projects are saved as .vertexa; your .lumora projects still open",
+    "A new start screen: points of light fly in and join into a glass gem. Tap it to skip",
+    "Settings has many more pages: Appearance, Controls, New models, Units, Files, Export and pictures, Shortcuts and About. Change the colour of the app, the text size, how fast the view turns and zooms, which light and background a new model starts with, your usual export format, and more. Every row and every page can be set back",
+    "The menu in Settings slides when it is longer than the window: drag it, use the wheel or the bar at its side. A moving arrow shows on each side that has more"
+   ]
+  },
   {
    "version": "1.0.37",
    "date": "2026-12-16",
@@ -57,7 +67,7 @@
    "items": [
     "Measuring shows what the numbers are: mm, cm, m, km, inches or feet. Choose the unit yourself or leave it on Automatic",
     "New: measure an area. Tap the corners and read it in square metres (or cm², mm² and so on), with the length around it",
-    "Lumora reads the unit from the model file where the file has one, says so when it had to assume it, and lets you change it. Projects remember it",
+    "Vertexa 3D Pro reads the unit from the model file where the file has one, says so when it had to assume it, and lets you change it. Projects remember it",
     "Measurements follow the model when you move, turn or scale it. Undo the last point, and thicker orange lines that show on light and dark models",
     "The reset button of every single slider and switch works, also in Effects (blacks, whites, shadows, highlights and the rest)",
     "On phones the settings step aside while you measure, so the whole model stays in reach",
@@ -75,15 +85,15 @@
    "version": "1.0.31",
    "date": "2026-12-15",
    "items": [
-    "Android 17: updates, the NAS and other PCs on the home network can be reached again. Android now asks once whether Lumora may use nearby devices: choose Allow",
-    "If it was not allowed, Lumora says so clearly and asks again when you press Check now"
+    "Android 17: updates, the NAS and other PCs on the home network can be reached again. Android now asks once whether Vertexa 3D Pro may use nearby devices: choose Allow",
+    "If it was not allowed, Vertexa 3D Pro says so clearly and asks again when you press Check now"
    ]
   },
   {
    "version": "1.0.30",
    "date": "2026-12-15",
    "items": [
-    "Lumora now tells you when a model was read but cannot be shown properly, why, and offers a fix where there is one",
+    "Vertexa 3D Pro now tells you when a model was read but cannot be shown properly, why, and offers a fix where there is one",
     "Models from Meshy that are really ZIP packages with an .obj name open correctly instead of showing 1 triangle",
     "3DS files with empty parts open again, and stand upright",
     "ZIP, RAR, 7z and TAR archives open like folders in the file explorer, and models open straight from inside them",
@@ -105,7 +115,7 @@
    "date": "2026-12-15",
    "items": [
     "Paired devices open your PC, and the NAS your PC is signed in to, without a user name or password; devices that are not paired have to sign in",
-    "Windows: Lumora can start with Windows, start quietly in the system tray, and stay in the tray when you minimize or close it (Settings, General)",
+    "Windows: Vertexa 3D Pro can start with Windows, start quietly in the system tray, and stay in the tray when you minimize or close it (Settings, General)",
     "Fixed a crash after closing the Settings window while a pairing code was shown",
     "Android: the crash window no longer comes back at every start; each crash is shown once"
    ]
@@ -132,25 +142,10 @@
     "Exports free memory by themselves when there is too little, and try again at the same texture size before asking you anything",
     "When the update server cannot be reached, the app tries again by itself and says what to check"
    ]
-  },
-  {
-   "version": "1.0.26",
-   "date": "2026-12-15",
-   "items": [
-    "Lumora 3D Pro for Windows: the same app on the PC, with updates, network places, projects and all export formats",
-    "Exact look exports now match the viewer for scans that carry colours on their points (they came out too dark)",
-    "Exact look exports: the empty parts of the texture are filled with the colours around them, so models keep their colour from far away",
-    "Exports use the full-size original textures for the exact look, not the smaller viewer copy",
-    "Exact look exports no longer look paler when opened in Lumora again",
-    "GLB export of big scans is much faster",
-    "A single .zip with a model inside opens again",
-    "OBJ exports at original size keep their textures (they could shrink to one pixel)",
-    "A newly opened model starts with neutral colour settings instead of those of the model before"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.37/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.38/android/web/",
   "files": {
    "assets/arcWorker-FD-V3jAz.js": {
     "sha256": "bce1a06f2ab1ee9477f4d5be014a5645d57fa62b914cb17011bcaa73bea74b67",
@@ -184,28 +179,28 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-BYE1AFYN.js": {
-    "sha256": "0c42d7e620bf41f0342ae56e57025eda25ce63fdf400adaa78e6303577cbe142",
+   "assets/esm-RJSzj9d6.js": {
+    "sha256": "4001b28325534f9897db50047443e332dbd7b606f9e9a2b1abace1cc2aa5d07d",
     "size": 331
    },
-   "assets/index-CI6yOTfU.js": {
-    "sha256": "c360f7ec1f41bbd6986d6ec39a38495c8a6532beea33c089deaabdd6eeb45a82",
-    "size": 2134545
+   "assets/index-BJxeXkAf.css": {
+    "sha256": "4a21297141e6f252246ad703e7ed428053489e08227ceb3145d665837c2b68be",
+    "size": 72804
    },
-   "assets/index-Cnv66fcw.css": {
-    "sha256": "e1bcd2353cfa739f24ebdba42d0551e71f8953eab19483e78b6f39159863954c",
-    "size": 66385
+   "assets/index-KzE84gZ2.js": {
+    "sha256": "905aaf8a2985b1f8bbdddf7598d4e40c4856da40da2384b9d54c7036d0cbeb8b",
+    "size": 2155499
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
     "size": 1002547
    },
-   "assets/web-Bs0Y9yce.js": {
-    "sha256": "1d46ed6ea1f0fbc89c4d042eca8a9c88fc18c48eff13260327c97db245853c88",
+   "assets/web-BpvWwweG.js": {
+    "sha256": "03b7d50d64d4489f97ad42ea5d587dfb1389a539c80c2355f8ed32c656febbc7",
     "size": 8438
    },
-   "assets/web-Dj3fZ_ny.js": {
-    "sha256": "cd1dcdaac6c3acdc596aba8c74f59a23fd974ee4bd1750cf3eae0dcbff29389c",
+   "assets/web-C2rIAz65.js": {
+    "sha256": "a435092bc78bfa6662489be04f9f7b6f720a481045a8ee02a1826902ca9fc331",
     "size": 365
    },
    "icon-512.png": {
@@ -213,8 +208,8 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "11799bac6ca21ee6e8a8605d10909d70359fff8452a2d3794531a7b5d2c92823",
-    "size": 12169
+    "sha256": "144288ba5bfe049cc64cd6040b9b9d19454a31b91d41f258eefadc47bfb33c98",
+    "size": 12082
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -257,14 +252,14 @@
     "size": 1395
    },
    "THIRD-PARTY-LICENSES.txt": {
-    "sha256": "d05aab53ae2e9788c78e664cbe4e4b49068690c84771cadef0bb00b957aad8f7",
-    "size": 108795
+    "sha256": "97d823fa471da1270389c216eb6ed5e5cca582891955ccd267f72edcf3bf8d2e",
+    "size": 108796
    }
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.37/Lumora3DPro-1.0.37.apk",
-  "size": 11042013,
-  "sha256": "d7aaa57e583080d116966e35ce68ea9449ef99d60f302b955555cf6cd4687975"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.38/Vertexa3DPro-1.0.38.apk",
+  "size": 11051529,
+  "sha256": "774586a305f6abbd8c62b8b299d104b7efd4f307b0e683303be70265b56ce5ed"
  }
 }

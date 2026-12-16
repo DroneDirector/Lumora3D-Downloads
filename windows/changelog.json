@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.38",
+    "date": "2026-12-16",
+    "items": [
+      "The app is now called Vertexa 3D Pro, everywhere. Your settings, sign-ins and paired devices stay. New projects are saved as .vertexa; your .lumora projects still open",
+      "A new start screen: points of light fly in and join into a glass gem. Tap it to skip",
+      "Settings has many more pages: Appearance, Controls, New models, Units, Files, Export and pictures, Shortcuts and About. Change the colour of the app, the text size, how fast the view turns and zooms, which light and background a new model starts with, your usual export format, and more. Every row and every page can be set back",
+      "The menu in Settings slides when it is longer than the window: drag it, use the wheel or the bar at its side. A moving arrow shows on each side that has more"
+    ]
+  },
+  {
     "version": "1.0.37",
     "date": "2026-12-16",
     "items": [
@@ -52,7 +62,7 @@
     "items": [
       "Measuring shows what the numbers are: mm, cm, m, km, inches or feet. Choose the unit yourself or leave it on Automatic",
       "New: measure an area. Tap the corners and read it in square metres (or cm², mm² and so on), with the length around it",
-      "Lumora reads the unit from the model file where the file has one, says so when it had to assume it, and lets you change it. Projects remember it",
+      "Vertexa 3D Pro reads the unit from the model file where the file has one, says so when it had to assume it, and lets you change it. Projects remember it",
       "Measurements follow the model when you move, turn or scale it. Undo the last point, and thicker orange lines that show on light and dark models",
       "The reset button of every single slider and switch works, also in Effects (blacks, whites, shadows, highlights and the rest)",
       "On phones the settings step aside while you measure, so the whole model stays in reach",
@@ -70,15 +80,15 @@
     "version": "1.0.31",
     "date": "2026-12-15",
     "items": [
-      "Android 17: updates, the NAS and other PCs on the home network can be reached again. Android now asks once whether Lumora may use nearby devices: choose Allow",
-      "If it was not allowed, Lumora says so clearly and asks again when you press Check now"
+      "Android 17: updates, the NAS and other PCs on the home network can be reached again. Android now asks once whether Vertexa 3D Pro may use nearby devices: choose Allow",
+      "If it was not allowed, Vertexa 3D Pro says so clearly and asks again when you press Check now"
     ]
   },
   {
     "version": "1.0.30",
     "date": "2026-12-15",
     "items": [
-      "Lumora now tells you when a model was read but cannot be shown properly, why, and offers a fix where there is one",
+      "Vertexa 3D Pro now tells you when a model was read but cannot be shown properly, why, and offers a fix where there is one",
       "Models from Meshy that are really ZIP packages with an .obj name open correctly instead of showing 1 triangle",
       "3DS files with empty parts open again, and stand upright",
       "ZIP, RAR, 7z and TAR archives open like folders in the file explorer, and models open straight from inside them",
@@ -100,7 +110,7 @@
     "date": "2026-12-15",
     "items": [
       "Paired devices open your PC, and the NAS your PC is signed in to, without a user name or password; devices that are not paired have to sign in",
-      "Windows: Lumora can start with Windows, start quietly in the system tray, and stay in the tray when you minimize or close it (Settings, General)",
+      "Windows: Vertexa 3D Pro can start with Windows, start quietly in the system tray, and stay in the tray when you minimize or close it (Settings, General)",
       "Fixed a crash after closing the Settings window while a pairing code was shown",
       "Android: the crash window no longer comes back at every start; each crash is shown once"
     ]
@@ -132,11 +142,11 @@
     "version": "1.0.26",
     "date": "2026-12-15",
     "items": [
-      "Lumora 3D Pro for Windows: the same app on the PC, with updates, network places, projects and all export formats",
+      "Vertexa 3D Pro for Windows: the same app on the PC, with updates, network places, projects and all export formats",
       "Exact look exports now match the viewer for scans that carry colours on their points (they came out too dark)",
       "Exact look exports: the empty parts of the texture are filled with the colours around them, so models keep their colour from far away",
       "Exports use the full-size original textures for the exact look, not the smaller viewer copy",
-      "Exact look exports no longer look paler when opened in Lumora again",
+      "Exact look exports no longer look paler when opened in Vertexa 3D Pro again",
       "GLB export of big scans is much faster",
       "A single .zip with a model inside opens again",
       "OBJ exports at original size keep their textures (they could shrink to one pixel)",
@@ -194,7 +204,7 @@
     "version": "1.0.19",
     "date": "2026-12-15",
     "items": [
-      "Export booster shows live numbers in the progress box: clock speed (and how much faster than before), how hard Lumora works the processor, and free memory gained, updated every second"
+      "Export booster shows live numbers in the progress box: clock speed (and how much faster than before), how hard Vertexa 3D Pro works the processor, and free memory gained, updated every second"
     ]
   },
   {
@@ -342,7 +352,7 @@
     "version": "1.0.1",
     "date": "2026-12-14",
     "items": [
-      "Lumora Link: browse your PC's drives on the home network without logging in"
+      "Vertexa Link: browse your PC's drives on the home network without logging in"
     ]
   }
 ]

@@ -9,25 +9,28 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<title>Lumora 3D Pro</title>
-  <script type="module" crossorigin src="./assets/index-CI6yOTfU.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Cnv66fcw.css">
+<title>Vertexa 3D Pro</title>
+  <script type="module" crossorigin src="./assets/index-KzE84gZ2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BJxeXkAf.css">
 </head>
 <body>
 <div class="blobs"><i></i><i></i><i></i></div>
 
 <!-- Splash screen -->
 <div id="splash">
-  <div class="splash-orb"><svg viewBox="0 0 100 100"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fe0ff"/><stop offset="1" stop-color="#2b6dff"/></linearGradient></defs><path d="M50 8 88 30v40L50 92 12 70V30z" fill="none" stroke="url(#sg)" stroke-width="5" stroke-linejoin="round"/><path d="M50 8v42m0 0 38-20M50 50 12 30M50 50v42" stroke="url(#sg)" stroke-width="3" opacity=".7"/><circle cx="50" cy="50" r="7" fill="#e9f7ff"/></svg></div>
-  <h1>Lumora <b>3D</b> <i class="pro">Pro</i></h1>
-  <p>See every model in its best light</p>
-  <div class="splash-bar"><i></i></div>
+  <div class="sp-sky"><i></i><i></i><i></i></div>
+  <canvas></canvas>
+  <div class="sp-text">
+    <h1 aria-label="Vertexa 3D Pro"><b data-t="VERTEXA 3D"><span style="--i:0">V</span><span style="--i:1">E</span><span style="--i:2">R</span><span style="--i:3">T</span><span style="--i:4">E</span><span style="--i:5">X</span><span style="--i:6">A</span> <em><span style="--i:7">3</span><span style="--i:8">D</span></em></b><i class="sp-pro">PRO</i></h1>
+    <p>See every model in its best light</p>
+    <div class="splash-bar"><i></i></div>
+  </div>
   <small id="splash-ver"></small>
-  <small id="splash-copy" class="splash-copy"></small>
+  <small id="splash-copy"></small>
 </div>
 
 <header class="titlebar">
-  <div class="brand"><span class="logo"></span>Lumora <b>3D</b> <i class="pro">Pro</i></div>
+  <div class="brand"><span class="logo"></span>Vertexa <b>3D</b> <i class="pro">Pro</i></div>
   <div class="tb-group">
     <button class="btn" id="b-open" title="Open model, folder, ZIP or project (Ctrl+O)"><span class="ic" data-i="open"></span><span class="lbl">Open</span></button>
     <button class="ibtn" id="b-net" title="Browse the network (NAS, other PCs)"><span class="ic" data-i="network"></span></button>
@@ -74,7 +77,7 @@
     
   </div>
   <div class="tb-drag"></div>
-    <button class="ibtn" id="b-quit" title="Quit Lumora 3D Pro"><span class="ic" data-i="power"></span></button>
+    <button class="ibtn" id="b-quit" title="Quit Vertexa 3D Pro"><span class="ic" data-i="power"></span></button>
 </header>
 
 <main id="stage">
@@ -172,7 +175,7 @@
 <input type="file" id="file-input" multiple hidden>
 <input type="file" id="folder-input" webkitdirectory multiple hidden>
 <input type="file" id="zip-input" accept=".zip,.rar,.7z,.tar,.tgz,.gz,.tbz2,.bz2,.txz,.xz,application/zip" hidden>
-<input type="file" id="project-input" accept=".lumora" hidden>
+<input type="file" id="project-input" accept=".vertexa,.lumora" hidden>
 <input type="file" id="hdr-input" accept=".hdr,.exr" hidden>
 </body>
 </html>

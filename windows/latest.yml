@@ -1,8 +1,8 @@
-version: 1.0.34
+version: 1.0.36
 files:
-  - url: https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.34/Lumora3DPro-Setup-1.0.34.exe
-    sha512: itW7aexqRpa4isywC5yC60qYCX1VJLahlQtAqACjlF6wt9Z1ADxJidYFUL1vacZ5RHZTtbkaBgGB3o+Xp7Bx5g==
-    size: 124928211
-path: https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.34/Lumora3DPro-Setup-1.0.34.exe
-sha512: itW7aexqRpa4isywC5yC60qYCX1VJLahlQtAqACjlF6wt9Z1ADxJidYFUL1vacZ5RHZTtbkaBgGB3o+Xp7Bx5g==
-releaseDate: '2026-12-16T10:04:48.393Z'
+  - url: https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.36/Lumora3DPro-Setup-1.0.36.exe
+    sha512: VUTtKU5kstKlb6kCnCJQA/Oo8ThWMZqPNzUQ3NCXmMBFP4vBE8bqL9dKUZouytNGP7OVnzRYA0q9Y/Fbj6HecA==
+    size: 124934785
+path: https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.36/Lumora3DPro-Setup-1.0.36.exe
+sha512: VUTtKU5kstKlb6kCnCJQA/Oo8ThWMZqPNzUQ3NCXmMBFP4vBE8bqL9dKUZouytNGP7OVnzRYA0q9Y/Fbj6HecA==
+releaseDate: '2026-12-16T13:02:02.117Z'

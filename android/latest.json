@@ -1,9 +1,35 @@
 {
- "version": "1.0.34",
- "nativeVersion": "1.0.34",
+ "version": "1.0.36",
+ "nativeVersion": "1.0.36",
  "date": "2026-12-16",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.36",
+   "date": "2026-12-16",
+   "items": [
+    "New Tools page in the side panel: sides, signature, section cut, measure, turntable, screenshot, full screen, layouts and help moved there from the … menu. The power button is always at the far right of the top bar",
+    "Saved views: keep any camera position with a name and go back to it with one tap",
+    "Measure angles, next to distances and areas. Measurements are now kept in projects",
+    "Notes: pin a text to a spot on the model; it stays there when you turn around",
+    "Before / after: hold a button (or B) to see the model as it was opened",
+    "Exploded view: pull the parts of a model apart with one slider. Exports and projects keep the real model",
+    "Width, height and depth shown on the model itself",
+    "Turntable video: one full turn in Full HD, wide, square or tall",
+    "Pictures up to 8K, with a transparent background or with sizes and notes, saved or copied",
+    "All-sides sheet: six sides of the model with its size on one page",
+    "My looks: keep light, colours and effects under a name and use them on any model",
+    "Every feature is now watched on its own: Settings → Crash reports shows which feature had a problem, what happened and its code",
+    "Fixed: on some Android devices the old picture could stay visible behind the new one. The app now tests the graphics chip once and adapts"
+   ]
+  },
+  {
+   "version": "1.0.35",
+   "date": "2026-12-16",
+   "items": [
+    "Simpler Updates page: the update server field is gone. The app always knows where to find updates"
+   ]
+  },
   {
    "version": "1.0.34",
    "date": "2026-12-16",
@@ -121,25 +147,10 @@
     "Measure: the trash button now clears the measurements on a finger tap too, and its tap area is bigger",
     "Measure: the card lists every distance you measured"
    ]
-  },
-  {
-   "version": "1.0.24",
-   "date": "2026-12-15",
-   "items": [
-    "Info: a Resolution line under Textures shows the size of every texture (the original size, also when a smaller copy is shown in the viewer)"
-   ]
-  },
-  {
-   "version": "1.0.23",
-   "date": "2026-12-15",
-   "items": [
-    "Stronger export booster: the screen drops to its slowest refresh rate during the export, so the chip's power and heat budget goes to the work instead of the display; it returns to normal afterwards",
-    "OBJ zip exports are faster: textures are stored in the zip as they are instead of being compressed a second time (same quality, same size)"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.34/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.36/android/web/",
   "files": {
    "assets/arcWorker-FD-V3jAz.js": {
     "sha256": "bce1a06f2ab1ee9477f4d5be014a5645d57fa62b914cb17011bcaa73bea74b67",
@@ -173,28 +184,28 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-3EP_xbYR.js": {
-    "sha256": "b1c97c16c53bc0edcc4cdcd09754b9185cdf195bc9227694f2b162886cfb7b48",
+   "assets/esm-B3GFAiLI.js": {
+    "sha256": "193860e6976366ab25446c2f6d8bf97d94706a3f0adf487bef118443568fd16f",
     "size": 331
    },
-   "assets/index-BoGKzvda.js": {
-    "sha256": "5f10413a6c7230c86df16f5e367c18f05ed3a430fd555c688124337577f0c720",
-    "size": 2085033
+   "assets/index-D_poepfq.css": {
+    "sha256": "13df831d7cf84ca47cfb6677b48c9dbfb234dc4fcf4891a5d9303452f7269f8c",
+    "size": 64096
    },
-   "assets/index-DflMOWCQ.css": {
-    "sha256": "ff6ff0a8dd5e08d03386d01c46711f3f004e177e29c1223ad41b3a87652011c6",
-    "size": 60485
+   "assets/index-ZbGbhl8W.js": {
+    "sha256": "cf41846a930085ddb3d68c4f1b4251572ad2e1dc2be8bde3ae5a312b21a378a5",
+    "size": 2131928
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
     "size": 1002547
    },
-   "assets/web-CEPt4fV5.js": {
-    "sha256": "94c956b82125ad85ff8eee52f82277ebabd702c5123f9c622c79f69d7b2607d7",
+   "assets/web-BEJ4Uk2O.js": {
+    "sha256": "58945dd12905a41b748e910fed119d8aa6c1a7a0cb1d9bf83fa6f066d35d872d",
     "size": 8438
    },
-   "assets/web-hsTznDI8.js": {
-    "sha256": "59935cf06f25f58bab35812b03dc5dec17b1186ae13973e52f1c13220d1dc257",
+   "assets/web-DrIWAs57.js": {
+    "sha256": "39d3a530513fb1bae653dbb6bc032fc03616c1fb5d86ad195bcb899057995cb5",
     "size": 365
    },
    "icon-512.png": {
@@ -202,8 +213,8 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "dd0811797fb45cbf398b86cc374d908ad2a80bc1ec3934cecbe236479c1360aa",
-    "size": 11590
+    "sha256": "2b13ec6b665c94caa836cac2f6b3bda826899cd095cb89a2a364778eaa5b022a",
+    "size": 11791
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -252,8 +263,8 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.34/Lumora3DPro-1.0.34.apk",
-  "size": 11022557,
-  "sha256": "0705dccb97fc633d0621e7b6eaa92dce838ad36756622dd012171fce709bda17"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.36/Lumora3DPro-1.0.36.apk",
+  "size": 11040573,
+  "sha256": "008bcdc181e3c28cfa3d71f3445b114cdad8ca0e46e6f770740576a8fa7a138e"
  }
 }

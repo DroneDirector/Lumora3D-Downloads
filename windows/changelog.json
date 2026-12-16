@@ -1,5 +1,31 @@
 [
   {
+    "version": "1.0.36",
+    "date": "2026-12-16",
+    "items": [
+      "New Tools page in the side panel: sides, signature, section cut, measure, turntable, screenshot, full screen, layouts and help moved there from the … menu. The power button is always at the far right of the top bar",
+      "Saved views: keep any camera position with a name and go back to it with one tap",
+      "Measure angles, next to distances and areas. Measurements are now kept in projects",
+      "Notes: pin a text to a spot on the model; it stays there when you turn around",
+      "Before / after: hold a button (or B) to see the model as it was opened",
+      "Exploded view: pull the parts of a model apart with one slider. Exports and projects keep the real model",
+      "Width, height and depth shown on the model itself",
+      "Turntable video: one full turn in Full HD, wide, square or tall",
+      "Pictures up to 8K, with a transparent background or with sizes and notes, saved or copied",
+      "All-sides sheet: six sides of the model with its size on one page",
+      "My looks: keep light, colours and effects under a name and use them on any model",
+      "Every feature is now watched on its own: Settings → Crash reports shows which feature had a problem, what happened and its code",
+      "Fixed: on some Android devices the old picture could stay visible behind the new one. The app now tests the graphics chip once and adapts"
+    ]
+  },
+  {
+    "version": "1.0.35",
+    "date": "2026-12-16",
+    "items": [
+      "Simpler Updates page: the update server field is gone. The app always knows where to find updates"
+    ]
+  },
+  {
     "version": "1.0.34",
     "date": "2026-12-16",
     "items": [

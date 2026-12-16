@@ -10,8 +10,8 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <title>Lumora 3D Pro</title>
-  <script type="module" crossorigin src="./assets/index-BoGKzvda.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DflMOWCQ.css">
+  <script type="module" crossorigin src="./assets/index-ZbGbhl8W.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D_poepfq.css">
 </head>
 <body>
 <div class="blobs"><i></i><i></i><i></i></div>
@@ -71,9 +71,10 @@
     <button class="ibtn" id="b-full" title="Full screen (F11)"><span class="ic" data-i="full"></span></button>
     <button class="ibtn" id="b-settings" title="Settings and updates"><span class="ic" data-i="settings"></span><i class="dot hidden" id="upd-dot"></i></button>
     <button class="ibtn" id="b-help" title="Help, shortcuts and about (?)"><span class="ic" data-i="help"></span></button>
-    <button class="ibtn" id="b-quit" title="Quit Lumora 3D Pro"><span class="ic" data-i="power"></span></button>
+    
   </div>
   <div class="tb-drag"></div>
+    <button class="ibtn" id="b-quit" title="Quit Lumora 3D Pro"><span class="ic" data-i="power"></span></button>
 </header>
 
 <main id="stage">
@@ -105,7 +106,7 @@
     <input type="range" class="slider" id="sec-pos" min="0" max="1" step="0.001" value="0.5">
   </div>
   <div id="measure-panel" class="float card hidden">
-    <div class="row"><div class="seg" id="m-mode"><button data-v="dist" class="on">Distance</button><button data-v="area">Area</button></div><span class="grow"></span>
+    <div class="row"><div class="seg" id="m-mode"><button data-v="dist" class="on">Distance</button><button data-v="area">Area</button><button data-v="angle">Angle</button></div><span class="grow"></span>
       <button class="btn small" id="m-done">Done</button><button class="ibtn" id="m-back" title="Undo the last point"><span class="ic" data-i="undo"></span></button><button class="ibtn" id="m-clear" title="Clear"><span class="ic" data-i="trash"></span></button></div>
     <p class="hint" id="m-hint"></p>
     <div class="m-units"><label>Show in <select id="m-show"></select></label><label>1 unit in the file <select id="m-unit"></select></label></div>
@@ -136,6 +137,7 @@
     <button data-tab="view" title="View"><span class="ic" data-i="eye"></span><em>View</em></button>
     <button data-tab="history" title="History"><span class="ic" data-i="history"></span><em>History</em></button>
     <button data-tab="info" title="Info"><span class="ic" data-i="info"></span><em>Info</em></button>
+    <button data-tab="tools" title="Tools"><span class="ic" data-i="wrench"></span><em>Tools</em></button>
   </nav>
   <div class="tab-body" id="tab-transform"></div>
   <div class="tab-body hidden" id="tab-material"></div>
@@ -143,7 +145,7 @@
   <div class="tab-body hidden" id="tab-effects"></div>
   <div class="tab-body hidden" id="tab-view"></div>
   <div class="tab-body hidden" id="tab-history"></div>
-  <div class="tab-body hidden" id="tab-info"></div>
+  <div class="tab-body hidden" id="tab-info"></div><div class="tab-body hidden" id="tab-tools"></div>
 </aside>
 
 <footer class="statusbar">

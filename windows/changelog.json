@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.0.37",
+    "date": "2026-12-16",
+    "items": [
+      "The tabs of the side panel (Transform, Material, Light ... Tools) have more room: the names no longer run into each other. Drag the row left and right; a moving arrow shows on each side that has more",
+      "Long file names in Recent, in the file window and at the bottom are shortened before the dot, so the file type (.glb, .fbx, .obj ...) is always in view"
+    ]
+  },
+  {
     "version": "1.0.36",
     "date": "2026-12-16",
     "items": [

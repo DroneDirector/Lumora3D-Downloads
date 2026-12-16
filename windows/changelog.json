@@ -1,5 +1,18 @@
 [
   {
+    "version": "1.0.34",
+    "date": "2026-12-16",
+    "items": [
+      "See your lights: while the Light section is open, every sun, bulb and spot is shown in the 3D view, from any side (front, back, left, right, top, bottom)",
+      "Drag a light to where you want it, with the mouse or a finger. For a spot you can also drag the point it shines at",
+      "New for every light: choose where it shines from (Front, Back, Left, Right, Above, Below or My view)",
+      "Projects remember where every light is, and GLB / glTF exports contain the lights exactly where you placed them",
+      "The export window says which file formats cannot store lights",
+      "Fixed: lights in exported files stood in the wrong place when the model was moved, turned or scaled",
+      "Fixed: clicking or tapping a side, edge or corner of the view cube now turns the view to it"
+    ]
+  },
+  {
     "version": "1.0.33",
     "date": "2026-12-16",
     "items": [

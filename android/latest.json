@@ -1,9 +1,24 @@
 {
- "version": "1.0.45",
- "nativeVersion": "1.0.45",
- "date": "2026-12-16",
+ "version": "1.0.46",
+ "nativeVersion": "1.0.46",
+ "date": "2026-12-17",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.46",
+   "date": "2026-12-17",
+   "items": [
+    "Build 3D models from nothing: New model on the start page, and a Create menu at the top of the left panel that is always in view (on phones a strip of tools at the left edge)",
+    "Drawing tools: line, rectangle, turned rectangle, circle, polygon, arc, freehand, push/pull, move, rotate, scale, offset, follow me, eraser, paint and a tape measure with guide lines. Type an exact size at any step, for example 2.5 m or 8x5 m",
+    "25 ready-made shapes, from box, ball, cylinder, cone and pyramid to stairs, arch, gear and flat shapes. Click one or drag it into the view; its sizes can be changed afterwards",
+    "Snap button: points connect exactly to corners, middles, centres, edges, faces and directions",
+    "Move single points, lines and faces, also of models you opened. Everything you create can be cut, joined, painted, exported and saved like any other part",
+    "Four views at once: one button at the top (or key 4) splits the window into four. Each view has its own direction and zoom and can be turned freely, and you can draw, pick and measure in any of them. The card of the tool folds to one line and can be dragged aside",
+    "Turning and moving the view now also works with perspective switched off",
+    "Blueprints: put pictures or PDF pages flat on the ground, upright on any side, at any angle or on a face, and draw over them. Set the real size from one known distance and check it with a second one. They are saved in the project",
+    "Measuring snaps to the real corners and is worked out in full precision"
+   ]
+  },
   {
    "version": "1.0.45",
    "date": "2026-12-16",
@@ -134,23 +149,10 @@
    "items": [
     "Simpler Updates page: the update server field is gone. The app always knows where to find updates"
    ]
-  },
-  {
-   "version": "1.0.34",
-   "date": "2026-12-16",
-   "items": [
-    "See your lights: while the Light section is open, every sun, bulb and spot is shown in the 3D view, from any side (front, back, left, right, top, bottom)",
-    "Drag a light to where you want it, with the mouse or a finger. For a spot you can also drag the point it shines at",
-    "New for every light: choose where it shines from (Front, Back, Left, Right, Above, Below or My view)",
-    "Projects remember where every light is, and GLB / glTF exports contain the lights exactly where you placed them",
-    "The export window says which file formats cannot store lights",
-    "Fixed: lights in exported files stood in the wrong place when the model was moved, turned or scaled",
-    "Fixed: clicking or tapping a side, edge or corner of the view cube now turns the view to it"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.45/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.46/android/web/",
   "files": {
    "assets/arcWorker-jEJ_HWvW.js": {
     "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
@@ -184,17 +186,17 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-Eo_64DfZ.js": {
-    "sha256": "5e757caebaffffd07c26be7207adf9e4f2fc075850a2602bba571c25f9207455",
+   "assets/esm-BSW-4eSR.js": {
+    "sha256": "ac80e7e8add241c61d54b8ee86eae12f382068738800c5148ca95dc3171663fb",
     "size": 331
    },
-   "assets/index-Bb47gd85.js": {
-    "sha256": "b8c09a9b936a255c450ebe89ac4474e2a1745638f7cf74c6f0e41d183a681920",
-    "size": 2416311
+   "assets/index-BcOcNz9E.css": {
+    "sha256": "6fb319ab000002b2a0f046e66dfb9f31489ec95d8618b82659a38daa2b5d580e",
+    "size": 83794
    },
-   "assets/index-BkpPI5XB.css": {
-    "sha256": "7ceee4cd37658483f404288cec1a931e79b6f0239442b17ed0fb3a1bbe4b6c6d",
-    "size": 76672
+   "assets/index-CUWxxtbT.js": {
+    "sha256": "09f87d7697b05ac5c430c52192a33a36d1c7083accb3d4ac4f544fe6ee67cea5",
+    "size": 2565852
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
@@ -204,17 +206,29 @@
     "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
     "size": 14848852
    },
+   "assets/pdf.min-BWduSFDG.js": {
+    "sha256": "f8ee4c5559dba609ef8414d42be534416ff86a30c7003d02619ecf98b1314bbf",
+    "size": 497820
+   },
+   "assets/pdf.worker.min-B5Yc7dP4.js": {
+    "sha256": "b4c8353ded0d88d2e2009574a29eb4e0c3ff7e942ecdf51ef5f71566a9667f31",
+    "size": 1327591
+   },
+   "assets/pdf.worker.min-ChrdkRVO.js": {
+    "sha256": "af8d3f8009c4e7505f11f92aec947fd4b379e4b3310eb031a1ea185d78a03367",
+    "size": 86
+   },
    "assets/samWorker-z6YVMCg2.js": {
     "sha256": "fe7d35a62a0a1272ff3813df299739ec72bc80ed05d02b2080aa7889f4f99fb0",
     "size": 79113
    },
-   "assets/web-DueDz7vd.js": {
-    "sha256": "2b15eb201111ba0041c234e4cd5443a9e60fef3337f592498d1db44155049fe2",
-    "size": 8438
-   },
-   "assets/web-DVQSqNPD.js": {
-    "sha256": "0c1117400931487e8be774f2a922a90707eedb4a1f8e0c6878b0328e63a380e3",
+   "assets/web-B-XFU_u7.js": {
+    "sha256": "2ed85450c0c14616f4081da93a67fe25eb565ac7bf8a8a5be67d5b93bc2a1f24",
     "size": 365
+   },
+   "assets/web-g_c8hcZ8.js": {
+    "sha256": "ed24e93721c6783fdbb30cb0adc68f96853c6ff7ef4c6fdef7684e4e6d41df88",
+    "size": 8438
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
     "sha256": "f53e17ab36a85348abc921608c777fad797736945733bf9adeda2a1562c5fc3f",
@@ -225,8 +239,8 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "32cb1919a299ecbf2420c62f508d7c8d099309da1e0513a3459659863f3978b0",
-    "size": 12481
+    "sha256": "16ada450566daa01167708ad084b83bc8c873171266e2d2f47387f0a7cdf1b6f",
+    "size": 12900
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -269,14 +283,14 @@
     "size": 1395
    },
    "THIRD-PARTY-LICENSES.txt": {
-    "sha256": "82273bbd3b769929376c629f917a919ce01ed09a83be1aade807018214fcf84b",
-    "size": 158705
+    "sha256": "e7b56409d3d995b14b5f25f4e77bed225a7ceaa0e5fdd97714b79243fb1e9160",
+    "size": 172191
    }
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.45/Vertexa3DPro-1.0.45.apk",
-  "size": 14992566,
-  "sha256": "187c536144c450838fc9b6c498eadd2b9fe7e8a0b454b4b1c8b63a2e1756419a"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.46/Vertexa3DPro-1.0.46.apk",
+  "size": 15594314,
+  "sha256": "5605a7253afc8f7b4f099481950532478328cf7ee467c683b793bc37a6723361"
  }
 }

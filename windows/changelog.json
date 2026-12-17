@@ -1,5 +1,20 @@
 [
   {
+    "version": "1.0.46",
+    "date": "2026-12-17",
+    "items": [
+      "Build 3D models from nothing: New model on the start page, and a Create menu at the top of the left panel that is always in view (on phones a strip of tools at the left edge)",
+      "Drawing tools: line, rectangle, turned rectangle, circle, polygon, arc, freehand, push/pull, move, rotate, scale, offset, follow me, eraser, paint and a tape measure with guide lines. Type an exact size at any step, for example 2.5 m or 8x5 m",
+      "25 ready-made shapes, from box, ball, cylinder, cone and pyramid to stairs, arch, gear and flat shapes. Click one or drag it into the view; its sizes can be changed afterwards",
+      "Snap button: points connect exactly to corners, middles, centres, edges, faces and directions",
+      "Move single points, lines and faces, also of models you opened. Everything you create can be cut, joined, painted, exported and saved like any other part",
+      "Four views at once: one button at the top (or key 4) splits the window into four. Each view has its own direction and zoom and can be turned freely, and you can draw, pick and measure in any of them. The card of the tool folds to one line and can be dragged aside",
+      "Turning and moving the view now also works with perspective switched off",
+      "Blueprints: put pictures or PDF pages flat on the ground, upright on any side, at any angle or on a face, and draw over them. Set the real size from one known distance and check it with a second one. They are saved in the project",
+      "Measuring snaps to the real corners and is worked out in full precision"
+    ]
+  },
+  {
     "version": "1.0.45",
     "date": "2026-12-16",
     "items": [

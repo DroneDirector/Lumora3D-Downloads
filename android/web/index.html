@@ -10,8 +10,8 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <title>Vertexa 3D Pro</title>
-  <script type="module" crossorigin src="./assets/index-Bb47gd85.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BkpPI5XB.css">
+  <script type="module" crossorigin src="./assets/index-CUWxxtbT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BcOcNz9E.css">
 </head>
 <body>
 <div class="blobs"><i></i><i></i><i></i></div>
@@ -55,6 +55,7 @@
     <button class="ibtn txt" data-view="bottom" title="Bottom (Ctrl+7)">Bo</button>
     <button class="ibtn" id="b-views" title="All views: sides, edges and corners (V)"><span class="ic" data-i="cube"></span></button>
     <button class="ibtn txt" id="b-ortho" title="Perspective / orthographic (5)">Persp</button>
+    <button class="ibtn" id="b-four" title="Four views at once (4)"><span class="ic" data-i="four"></span></button>
   </div>
   <div class="tb-group">
     <select id="s-display" title="Display mode">
@@ -81,8 +82,8 @@
 </header>
 
 <main id="stage">
-  <canvas id="view"></canvas>
-  <div id="labels"></div>
+  <div id="pane"><canvas id="view"></canvas><div id="labels"></div><canvas id="cut-lines"></canvas><canvas id="make-lines"></canvas></div>
+  <div id="quad"></div>
   <div id="welcome">
     <div class="card welcome-card">
       <div class="w-orb"><span class="ic big" data-i="cube"></span></div>
@@ -90,6 +91,7 @@
       <p>Drop a file or folder here, or choose one. Textures in the same folder are found automatically.</p>
       <div class="w-actions">
         <button class="btn" id="w-open"><span class="ic" data-i="open"></span>Open model</button>
+        <button class="btn" id="w-new"><span class="ic" data-i="cube"></span>New model</button>
         <button class="btn ghost" id="w-folder"><span class="ic" data-i="folder"></span>Open folder</button>
         <button class="btn ghost" id="w-zip"><span class="ic" data-i="zip"></span>Open ZIP</button>
         <button class="btn ghost" id="w-project"><span class="ic" data-i="star"></span>Open project</button>
@@ -108,7 +110,7 @@
       <button class="ibtn" id="sec-flip" title="Flip side"><span class="ic" data-i="flip"></span></button></div>
     <input type="range" class="slider" id="sec-pos" min="0" max="1" step="0.001" value="0.5">
   </div>
-  <canvas id="cut-lines"></canvas>
+  <div id="make-panel" class="float card hidden"></div>
   <div id="cut-panel" class="float card hidden"></div>
   <div id="measure-panel" class="float card hidden">
     <div class="row"><div class="seg" id="m-mode"><button data-v="dist" class="on">Distance</button><button data-v="area">Area</button><button data-v="angle">Angle</button></div><span class="grow"></span>
@@ -124,7 +126,9 @@
   <div id="hidden-bar" class="float hidden"><span></span><button class="btn small ghost" id="hb-undo" title="Show what was hidden last">Undo hide</button><button class="btn small" id="hb-all">Show all</button></div>
 </main>
 
+<nav id="make-strip" class="card"></nav>
 <aside id="left" class="side">
+  <section id="create"></section>
   <div class="side-head"><h3>Parts</h3><input type="search" id="part-filter" placeholder="Filter…"></div>
   <div class="part-tools">
     <button class="chip" id="p-showall" title="Show all parts">Show all</button>

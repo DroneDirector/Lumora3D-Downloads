@@ -1,9 +1,25 @@
 {
- "version": "1.0.48",
- "nativeVersion": "1.0.48",
+ "version": "1.0.49",
+ "nativeVersion": "1.0.49",
  "date": "2026-12-17",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.49",
+   "date": "2026-12-17",
+   "items": [
+    "Two pages in the tool strip on the left: Build and Shape, with a switch at the top",
+    "Smooth surface: rounds a whole part in four steps while you keep working on the simple shape; click edges that must stay sharp",
+    "Add edges: rings of new edges around a part, or a straight cut across its faces",
+    "Surface through outlines: choose two or more closed outlines and a smooth surface is drawn through them",
+    "Smooth curve: click points and drag the handles; makes a line, a closed outline or a round rod",
+    "Live mirror: build one half and the other half follows at once",
+    "Soft move: drag one place and everything around it follows gently, with your own reach",
+    "Choosing a part also offers the fitting shape tools in the card at the bottom",
+    "Arrows at the top and bottom of the tool strip show when there are more tools, and move the strip",
+    "Joining, subtracting and splitting parts works with smooth and mirrored parts too"
+   ]
+  },
   {
    "version": "1.0.48",
    "date": "2026-12-17",
@@ -146,18 +162,10 @@
     "Settings has many more pages: Appearance, Controls, New models, Units, Files, Export and pictures, Shortcuts and About. Change the colour of the app, the text size, how fast the view turns and zooms, which light and background a new model starts with, your usual export format, and more. Every row and every page can be set back",
     "The menu in Settings slides when it is longer than the window: drag it, use the wheel or the bar at its side. A moving arrow shows on each side that has more"
    ]
-  },
-  {
-   "version": "1.0.37",
-   "date": "2026-12-16",
-   "items": [
-    "The tabs of the side panel (Transform, Material, Light ... Tools) have more room: the names no longer run into each other. Drag the row left and right; a moving arrow shows on each side that has more",
-    "Long file names in Recent, in the file window and at the bottom are shortened before the dot, so the file type (.glb, .fbx, .obj ...) is always in view"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.48/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.49/android/web/",
   "files": {
    "assets/arcWorker-jEJ_HWvW.js": {
     "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
@@ -195,17 +203,17 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-cAFGv_I_.js": {
-    "sha256": "c45e7ac0cd6dad3a8f374ad1141f2b1df6755aa5cf75463783b67173c4fa892f",
+   "assets/esm-L5TpzBua.js": {
+    "sha256": "42a0ed8f3bbaa991b7fdf7c25fccde1e4201638a65c91cb75c02060291cd13c5",
     "size": 331
    },
-   "assets/index-CdWja76S.css": {
-    "sha256": "b73b5ec7a61b2cd3ba07310d6219356913c5ff7f1452e0a0156c04ab17a00897",
-    "size": 88557
+   "assets/index-DA9cC8gT.css": {
+    "sha256": "d6320391a3daa16de819b76bc54a3940c90fde1130c2d22c31f25c469f45dfd6",
+    "size": 89324
    },
-   "assets/index-DvSDFC3-.js": {
-    "sha256": "9c3927f9f95a57c8a5078c45e8d722e1329cfcc759ffec9928bc1b48041f7146",
-    "size": 2666293
+   "assets/index-DUt-s3c4.js": {
+    "sha256": "6ac2c624aa7a37cc920ea410f99c7c65edb1df854dd334000a6aeaa2c3182833",
+    "size": 2714648
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
@@ -215,16 +223,16 @@
     "sha256": "9d749c9e04e6c2af502f2748b4f2fc667e10ecb10ed04ecd63148d8a8f001695",
     "size": 601953
    },
-   "assets/manifold-DIa6Y0U-.js": {
-    "sha256": "18a347a2f79dd4dc4b545e88aa8f29a5a6efd1a853f227ef5017eef924b2b0f8",
+   "assets/manifold-CfO5ViFB.js": {
+    "sha256": "11c70d5d3130c6abe98b7b30aefea98e0da97adc82eea4d18f3461964cc9226a",
     "size": 46577
    },
    "assets/manifold-DloR7K4w.js": {
     "sha256": "67537f6bf9311166a9501f30875648d2f215ddd9154705c0921c0c6f05eb960a",
     "size": 82
    },
-   "assets/opentype-COckXg6b.js": {
-    "sha256": "bd206b9143c297e9f5bddc56134b4898a16c322929d97e9a48e8695f9d1e748f",
+   "assets/opentype-Bs_QXWF0.js": {
+    "sha256": "0ab0060d120f189b167c4e79b905dae4239447ea466d457932ec48637e8b1939",
     "size": 240585
    },
    "assets/ort-wasm-simd-threaded-qh98TCA_.wasm": {
@@ -255,16 +263,16 @@
     "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
     "size": 20260
    },
-   "assets/web-Bkbb-hBx.js": {
-    "sha256": "e0e7b56e329368ba73e7649eaab6b7ff8ef0fe7b761dd981db5d3c5d7e95983a",
+   "assets/web-DgT3Mu6G.js": {
+    "sha256": "99125ea661f798e4112a98791876d3679afbedfdb13b5895a31a86e147725931",
     "size": 8438
    },
-   "assets/web-CywPALub.js": {
-    "sha256": "42a9ee6dc862660f23ee3f1a1ee9c0f50f334a6b61785c7bf026beb64d68bbd2",
+   "assets/web-DvO55Ix4.js": {
+    "sha256": "ad1db9de507e3ac4141bc3a9a58807dee1111d701030eadab601d628694175af",
     "size": 365
    },
-   "assets/__vite-browser-external-CPaAaA1O.js": {
-    "sha256": "4b3eab4305e1b6ebffbc2f26499abf1bc6acc7e158547539030e36fa34b8563d",
+   "assets/__vite-browser-external-B1ImPWpU.js": {
+    "sha256": "73fcde45a5ad1d463df2032007a5af9480acc73c67bea6942a3bf740d0f91b19",
     "size": 92
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
@@ -276,7 +284,7 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "a493b79969ce65a602bd553b8cb0b1e5cf7daefcc280c78a19279bf6860d5436",
+    "sha256": "c22e4f517cbe0056f4522630b5177165003ebdf095b346d7de0ccaaf9544e776",
     "size": 12973
    },
    "libs/basis/basis_transcoder.js": {
@@ -326,8 +334,8 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.48/Vertexa3DPro-1.0.48.apk",
-  "size": 16081642,
-  "sha256": "1abc63313a284e3a44e2dc87ad8705d540ccea892106b7be74e2bb043b7e25ad"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.49/Vertexa3DPro-1.0.49.apk",
+  "size": 16100114,
+  "sha256": "5b826c769810103be43b9eaca9c5b95dd11b798ef88ff8a40d5a6c63d5f01c35"
  }
 }

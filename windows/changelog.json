@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.0.49",
+    "date": "2026-12-17",
+    "items": [
+      "Two pages in the tool strip on the left: Build and Shape, with a switch at the top",
+      "Smooth surface: rounds a whole part in four steps while you keep working on the simple shape; click edges that must stay sharp",
+      "Add edges: rings of new edges around a part, or a straight cut across its faces",
+      "Surface through outlines: choose two or more closed outlines and a smooth surface is drawn through them",
+      "Smooth curve: click points and drag the handles; makes a line, a closed outline or a round rod",
+      "Live mirror: build one half and the other half follows at once",
+      "Soft move: drag one place and everything around it follows gently, with your own reach",
+      "Choosing a part also offers the fitting shape tools in the card at the bottom",
+      "Arrows at the top and bottom of the tool strip show when there are more tools, and move the strip",
+      "Joining, subtracting and splitting parts works with smooth and mirrored parts too"
+    ]
+  },
+  {
     "version": "1.0.48",
     "date": "2026-12-17",
     "items": [

@@ -1,9 +1,24 @@
 {
- "version": "1.0.47",
- "nativeVersion": "1.0.47",
+ "version": "1.0.48",
+ "nativeVersion": "1.0.48",
  "date": "2026-12-17",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.48",
+   "date": "2026-12-17",
+   "items": [
+    "Measure, Face: one tap gives the area, the outline and the width and height of a whole face",
+    "Measure, Hole: one tap gives the diameter, the radius and the distance around a hole or circle",
+    "Hole tool: your own size or screw sizes M2 to M12, for a screw that goes through, for cutting a thread or for a brass nut, with a gap for printing, sloped or straight head, through one wall, through everything or only so deep, and exact distances to the edges",
+    "Text tool: raised, cut in, cut through or as its own part, with three fonts or your own font file",
+    "Round edges: rounds or bevels one edge, several or all, with the biggest possible size shown when it does not fit",
+    "Join, Subtract and Keep shared: make one part out of several, cut one part out of another, or keep only what they share",
+    "Split for printing: cuts a part into pieces that fit your printer, with pegs and holes that line them up",
+    "Drawing: flat drawings with sizes as PDF at true size or any scale, and as DXF for laser cutters and other programs",
+    "Sizes can be typed with the unit written out, such as 1 inch, 2 feet or 3 meters"
+   ]
+  },
   {
    "version": "1.0.47",
    "date": "2026-12-17",
@@ -139,29 +154,10 @@
     "The tabs of the side panel (Transform, Material, Light ... Tools) have more room: the names no longer run into each other. Drag the row left and right; a moving arrow shows on each side that has more",
     "Long file names in Recent, in the file window and at the bottom are shortened before the dot, so the file type (.glb, .fbx, .obj ...) is always in view"
    ]
-  },
-  {
-   "version": "1.0.36",
-   "date": "2026-12-16",
-   "items": [
-    "New Tools page in the side panel: sides, signature, section cut, measure, turntable, screenshot, full screen, layouts and help moved there from the … menu. The power button is always at the far right of the top bar",
-    "Saved views: keep any camera position with a name and go back to it with one tap",
-    "Measure angles, next to distances and areas. Measurements are now kept in projects",
-    "Notes: pin a text to a spot on the model; it stays there when you turn around",
-    "Before / after: hold a button (or B) to see the model as it was opened",
-    "Exploded view: pull the parts of a model apart with one slider. Exports and projects keep the real model",
-    "Width, height and depth shown on the model itself",
-    "Turntable video: one full turn in Full HD, wide, square or tall",
-    "Pictures up to 8K, with a transparent background or with sizes and notes, saved or copied",
-    "All-sides sheet: six sides of the model with its size on one page",
-    "My looks: keep light, colours and effects under a name and use them on any model",
-    "Every feature is now watched on its own: Settings → Crash reports shows which feature had a problem, what happened and its code",
-    "Fixed: on some Android devices the old picture could stay visible behind the new one. The app now tests the graphics chip once and adapts"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.47/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.48/android/web/",
   "files": {
    "assets/arcWorker-jEJ_HWvW.js": {
     "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
@@ -174,6 +170,10 @@
    "assets/basis_transcoder-VXdx5NbI.wasm": {
     "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a",
     "size": 527333
+   },
+   "assets/bold-9qSZS9o1.ttf": {
+    "sha256": "91749541ac7b2c328b58832b7e2c4df809d7e2ba38d62a3a5aa3f8e38b271814",
+    "size": 100932
    },
    "assets/draco_decoder-C32yEggz.wasm": {
     "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2",
@@ -195,21 +195,37 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-DNTnZBKt.js": {
-    "sha256": "2ad1717f23464dc140c9429e7a392dd30dc2148056a42305d01686d17fcbd57d",
+   "assets/esm-cAFGv_I_.js": {
+    "sha256": "c45e7ac0cd6dad3a8f374ad1141f2b1df6755aa5cf75463783b67173c4fa892f",
     "size": 331
    },
-   "assets/index-D45xPg3F.css": {
-    "sha256": "f4a7f372cebd8f97263a8af66d7bd795dc3dfc131ded01fd7dd338ce608ba910",
-    "size": 87874
+   "assets/index-CdWja76S.css": {
+    "sha256": "b73b5ec7a61b2cd3ba07310d6219356913c5ff7f1452e0a0156c04ab17a00897",
+    "size": 88557
    },
-   "assets/index-wnBrq_m6.js": {
-    "sha256": "e1efb5b50b15d94b30aefdd8b462fca35b3dc197363df2fd219c0b22a604a25f",
-    "size": 2596555
+   "assets/index-DvSDFC3-.js": {
+    "sha256": "9c3927f9f95a57c8a5078c45e8d722e1329cfcc759ffec9928bc1b48041f7146",
+    "size": 2666293
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
     "size": 1002547
+   },
+   "assets/manifold-BjgfFrW-.wasm": {
+    "sha256": "9d749c9e04e6c2af502f2748b4f2fc667e10ecb10ed04ecd63148d8a8f001695",
+    "size": 601953
+   },
+   "assets/manifold-DIa6Y0U-.js": {
+    "sha256": "18a347a2f79dd4dc4b545e88aa8f29a5a6efd1a853f227ef5017eef924b2b0f8",
+    "size": 46577
+   },
+   "assets/manifold-DloR7K4w.js": {
+    "sha256": "67537f6bf9311166a9501f30875648d2f215ddd9154705c0921c0c6f05eb960a",
+    "size": 82
+   },
+   "assets/opentype-COckXg6b.js": {
+    "sha256": "bd206b9143c297e9f5bddc56134b4898a16c322929d97e9a48e8695f9d1e748f",
+    "size": 240585
    },
    "assets/ort-wasm-simd-threaded-qh98TCA_.wasm": {
     "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
@@ -227,17 +243,29 @@
     "sha256": "af8d3f8009c4e7505f11f92aec947fd4b379e4b3310eb031a1ea185d78a03367",
     "size": 86
    },
+   "assets/plain-BZK9ymm3.ttf": {
+    "sha256": "139dce659100a83bf95b48474696e448bee95631ef84fd3d0437ced2bf33cf73",
+    "size": 153192
+   },
    "assets/samWorker-z6YVMCg2.js": {
     "sha256": "fe7d35a62a0a1272ff3813df299739ec72bc80ed05d02b2080aa7889f4f99fb0",
     "size": 79113
    },
-   "assets/web-D3ZPTJJb.js": {
-    "sha256": "739a3ef2b0f1490f05e7a4bbb4059aea4e0a319ba615f539436b0e4de81e4976",
+   "assets/stencil-DlEe9TKZ.ttf": {
+    "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
+    "size": 20260
+   },
+   "assets/web-Bkbb-hBx.js": {
+    "sha256": "e0e7b56e329368ba73e7649eaab6b7ff8ef0fe7b761dd981db5d3c5d7e95983a",
     "size": 8438
    },
-   "assets/web-hv7WdVXD.js": {
-    "sha256": "5b47214bce0e2b0391e9687b9e10bd2d38fa7e19393daee1d857c6682494c287",
+   "assets/web-CywPALub.js": {
+    "sha256": "42a9ee6dc862660f23ee3f1a1ee9c0f50f334a6b61785c7bf026beb64d68bbd2",
     "size": 365
+   },
+   "assets/__vite-browser-external-CPaAaA1O.js": {
+    "sha256": "4b3eab4305e1b6ebffbc2f26499abf1bc6acc7e158547539030e36fa34b8563d",
+    "size": 92
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
     "sha256": "f53e17ab36a85348abc921608c777fad797736945733bf9adeda2a1562c5fc3f",
@@ -248,8 +276,8 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "de1fde66f1877e1b2c884c2c8379f6650b8ce19dd3a0c44b0fadc60e261c7708",
-    "size": 12903
+    "sha256": "a493b79969ce65a602bd553b8cb0b1e5cf7daefcc280c78a19279bf6860d5436",
+    "size": 12973
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -292,14 +320,14 @@
     "size": 1395
    },
    "THIRD-PARTY-LICENSES.txt": {
-    "sha256": "e7b56409d3d995b14b5f25f4e77bed225a7ceaa0e5fdd97714b79243fb1e9160",
-    "size": 172191
+    "sha256": "a38a9d321c30750b1a7d926f11b03f165b238e841fd73a0dc4ab806702dc769f",
+    "size": 194218
    }
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.47/Vertexa3DPro-1.0.47.apk",
-  "size": 15606550,
-  "sha256": "85ece76cad3c0774f9242c421da50265cb1c0b6e6b798566e2cd39d8a6e1b563"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.48/Vertexa3DPro-1.0.48.apk",
+  "size": 16081642,
+  "sha256": "1abc63313a284e3a44e2dc87ad8705d540ccea892106b7be74e2bb043b7e25ad"
  }
 }

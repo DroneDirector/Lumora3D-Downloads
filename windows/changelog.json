@@ -1,5 +1,20 @@
 [
   {
+    "version": "1.0.48",
+    "date": "2026-12-17",
+    "items": [
+      "Measure, Face: one tap gives the area, the outline and the width and height of a whole face",
+      "Measure, Hole: one tap gives the diameter, the radius and the distance around a hole or circle",
+      "Hole tool: your own size or screw sizes M2 to M12, for a screw that goes through, for cutting a thread or for a brass nut, with a gap for printing, sloped or straight head, through one wall, through everything or only so deep, and exact distances to the edges",
+      "Text tool: raised, cut in, cut through or as its own part, with three fonts or your own font file",
+      "Round edges: rounds or bevels one edge, several or all, with the biggest possible size shown when it does not fit",
+      "Join, Subtract and Keep shared: make one part out of several, cut one part out of another, or keep only what they share",
+      "Split for printing: cuts a part into pieces that fit your printer, with pegs and holes that line them up",
+      "Drawing: flat drawings with sizes as PDF at true size or any scale, and as DXF for laser cutters and other programs",
+      "Sizes can be typed with the unit written out, such as 1 inch, 2 feet or 3 meters"
+    ]
+  },
+  {
     "version": "1.0.47",
     "date": "2026-12-17",
     "items": [

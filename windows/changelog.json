@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.0.47",
+    "date": "2026-12-17",
+    "items": [
+      "Paint with textures: Pick a texture opens the built-in file explorer. Stretch, fill, whole picture, repeat or the model's own UV, wrapped automatically, on each face, as a box or around, with size, width, height, turn, position and mirror",
+      "The start button for a new model is now called Create model",
+      "Sharper thin lines, and the lower quality levels now really use less graphics memory, also right after starting",
+      "Materials menu: a pull-down at the top right, only there while Paint is chosen. Specular colour, bump, normal, detail, roughness, metalness, ambient occlusion, glow, see-through and clear coat, each as a value, a colour or a texture, and ready-made materials",
+      "The painted textures are saved in projects and exported in their original size",
+      "The creation menu on the left always stays. The button of the pull-out panel now sits on its right side, and the button at the top right hides and shows the pull-out panels only",
+      "Four views: the colours and all other tool options stay in view, and can be made small",
+      "The floor grid grows by itself so it is always larger than what you build. View, Grid size sets a size from 10 cm upwards",
+      "Pick a colour takes over the whole look of a part, with its textures",
+      "Repaired: sending crash reports by itself had stopped working"
+    ]
+  },
+  {
     "version": "1.0.46",
     "date": "2026-12-17",
     "items": [

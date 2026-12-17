@@ -1,9 +1,25 @@
 {
- "version": "1.0.46",
- "nativeVersion": "1.0.46",
+ "version": "1.0.47",
+ "nativeVersion": "1.0.47",
  "date": "2026-12-17",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.47",
+   "date": "2026-12-17",
+   "items": [
+    "Paint with textures: Pick a texture opens the built-in file explorer. Stretch, fill, whole picture, repeat or the model's own UV, wrapped automatically, on each face, as a box or around, with size, width, height, turn, position and mirror",
+    "The start button for a new model is now called Create model",
+    "Sharper thin lines, and the lower quality levels now really use less graphics memory, also right after starting",
+    "Materials menu: a pull-down at the top right, only there while Paint is chosen. Specular colour, bump, normal, detail, roughness, metalness, ambient occlusion, glow, see-through and clear coat, each as a value, a colour or a texture, and ready-made materials",
+    "The painted textures are saved in projects and exported in their original size",
+    "The creation menu on the left always stays. The button of the pull-out panel now sits on its right side, and the button at the top right hides and shows the pull-out panels only",
+    "Four views: the colours and all other tool options stay in view, and can be made small",
+    "The floor grid grows by itself so it is always larger than what you build. View, Grid size sets a size from 10 cm upwards",
+    "Pick a colour takes over the whole look of a part, with its textures",
+    "Repaired: sending crash reports by itself had stopped working"
+   ]
+  },
   {
    "version": "1.0.46",
    "date": "2026-12-17",
@@ -142,17 +158,10 @@
     "Every feature is now watched on its own: Settings → Crash reports shows which feature had a problem, what happened and its code",
     "Fixed: on some Android devices the old picture could stay visible behind the new one. The app now tests the graphics chip once and adapts"
    ]
-  },
-  {
-   "version": "1.0.35",
-   "date": "2026-12-16",
-   "items": [
-    "Simpler Updates page: the update server field is gone. The app always knows where to find updates"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.46/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.47/android/web/",
   "files": {
    "assets/arcWorker-jEJ_HWvW.js": {
     "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
@@ -186,17 +195,17 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-BSW-4eSR.js": {
-    "sha256": "ac80e7e8add241c61d54b8ee86eae12f382068738800c5148ca95dc3171663fb",
+   "assets/esm-DNTnZBKt.js": {
+    "sha256": "2ad1717f23464dc140c9429e7a392dd30dc2148056a42305d01686d17fcbd57d",
     "size": 331
    },
-   "assets/index-BcOcNz9E.css": {
-    "sha256": "6fb319ab000002b2a0f046e66dfb9f31489ec95d8618b82659a38daa2b5d580e",
-    "size": 83794
+   "assets/index-D45xPg3F.css": {
+    "sha256": "f4a7f372cebd8f97263a8af66d7bd795dc3dfc131ded01fd7dd338ce608ba910",
+    "size": 87874
    },
-   "assets/index-CUWxxtbT.js": {
-    "sha256": "09f87d7697b05ac5c430c52192a33a36d1c7083accb3d4ac4f544fe6ee67cea5",
-    "size": 2565852
+   "assets/index-wnBrq_m6.js": {
+    "sha256": "e1efb5b50b15d94b30aefdd8b462fca35b3dc197363df2fd219c0b22a604a25f",
+    "size": 2596555
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
@@ -222,13 +231,13 @@
     "sha256": "fe7d35a62a0a1272ff3813df299739ec72bc80ed05d02b2080aa7889f4f99fb0",
     "size": 79113
    },
-   "assets/web-B-XFU_u7.js": {
-    "sha256": "2ed85450c0c14616f4081da93a67fe25eb565ac7bf8a8a5be67d5b93bc2a1f24",
-    "size": 365
-   },
-   "assets/web-g_c8hcZ8.js": {
-    "sha256": "ed24e93721c6783fdbb30cb0adc68f96853c6ff7ef4c6fdef7684e4e6d41df88",
+   "assets/web-D3ZPTJJb.js": {
+    "sha256": "739a3ef2b0f1490f05e7a4bbb4059aea4e0a319ba615f539436b0e4de81e4976",
     "size": 8438
+   },
+   "assets/web-hv7WdVXD.js": {
+    "sha256": "5b47214bce0e2b0391e9687b9e10bd2d38fa7e19393daee1d857c6682494c287",
+    "size": 365
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
     "sha256": "f53e17ab36a85348abc921608c777fad797736945733bf9adeda2a1562c5fc3f",
@@ -239,8 +248,8 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "16ada450566daa01167708ad084b83bc8c873171266e2d2f47387f0a7cdf1b6f",
-    "size": 12900
+    "sha256": "de1fde66f1877e1b2c884c2c8379f6650b8ce19dd3a0c44b0fadc60e261c7708",
+    "size": 12903
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -289,8 +298,8 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.46/Vertexa3DPro-1.0.46.apk",
-  "size": 15594314,
-  "sha256": "5605a7253afc8f7b4f099481950532478328cf7ee467c683b793bc37a6723361"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.47/Vertexa3DPro-1.0.47.apk",
+  "size": 15606550,
+  "sha256": "85ece76cad3c0774f9242c421da50265cb1c0b6e6b798566e2cd39d8a6e1b563"
  }
 }

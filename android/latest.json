@@ -1,9 +1,24 @@
 {
- "version": "1.0.49",
- "nativeVersion": "1.0.49",
+ "version": "1.0.50",
+ "nativeVersion": "1.0.50",
  "date": "2026-12-17",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.50",
+   "date": "2026-12-17",
+   "items": [
+    "Demo files: 16 finished models come with the app, each with a picture: car, propeller plane, motor boat, rocket, robot, house, sofa, lamp, chess queen and more. They work without internet",
+    "Guide book inside the app: 15 chapters with pictures about every tool, standard and advanced shapes, and how to build a car, a small propeller plane and a motor boat step by step",
+    "The guide book can be saved as a PDF",
+    "A short tour at the first start shows where everything is; stop it, skip it or switch it off, and start it again from Settings, Guide and tour",
+    "A second short tour for the building tools opens with your first own model",
+    "Select, Place and turn: type the exact place and angle of a part",
+    "Colours of your own models look the way you picked them, no longer washed out",
+    "Choosing a ready-made shape with no model open now starts a new model",
+    "Fixed: own models with renamed parts open again with every part in its place and with its name, also projects saved earlier"
+   ]
+  },
   {
    "version": "1.0.49",
    "date": "2026-12-17",
@@ -152,20 +167,10 @@
     "Fixed: models with animation or bones lost their movement in GLB and GLTF exports. They now keep it with the looks “Changed materials” and “Only material changes”",
     "Fixed: on an upright phone the animation bar was behind the panel"
    ]
-  },
-  {
-   "version": "1.0.38",
-   "date": "2026-12-16",
-   "items": [
-    "The app is now called Vertexa 3D Pro, everywhere. Your settings, sign-ins and paired devices stay. New projects are saved as .vertexa; your .lumora projects still open",
-    "A new start screen: points of light fly in and join into a glass gem. Tap it to skip",
-    "Settings has many more pages: Appearance, Controls, New models, Units, Files, Export and pictures, Shortcuts and About. Change the colour of the app, the text size, how fast the view turns and zooms, which light and background a new model starts with, your usual export format, and more. Every row and every page can be set back",
-    "The menu in Settings slides when it is longer than the window: drag it, use the wheel or the bar at its side. A moving arrow shows on each side that has more"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.49/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.50/android/web/",
   "files": {
    "assets/arcWorker-jEJ_HWvW.js": {
     "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
@@ -203,17 +208,17 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-L5TpzBua.js": {
-    "sha256": "42a0ed8f3bbaa991b7fdf7c25fccde1e4201638a65c91cb75c02060291cd13c5",
+   "assets/esm-CYXe2TcB.js": {
+    "sha256": "e1cd46606035a122ea273236eb8fce35db0552e2cd5984be561d5d43815a9a95",
     "size": 331
    },
-   "assets/index-DA9cC8gT.css": {
-    "sha256": "d6320391a3daa16de819b76bc54a3940c90fde1130c2d22c31f25c469f45dfd6",
-    "size": 89324
+   "assets/index-CBLO1Ah4.js": {
+    "sha256": "b5c63472f65f2cfd6df647388624a34874041402ec3f5ad12506101fcbd9954f",
+    "size": 2728498
    },
-   "assets/index-DUt-s3c4.js": {
-    "sha256": "6ac2c624aa7a37cc920ea410f99c7c65edb1df854dd334000a6aeaa2c3182833",
-    "size": 2714648
+   "assets/index-TdCssLXb.css": {
+    "sha256": "b0aac7b33faf3a47c5f9659e54051e6000108c3418e7957cb359251917e2ffaf",
+    "size": 92562
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
@@ -223,16 +228,16 @@
     "sha256": "9d749c9e04e6c2af502f2748b4f2fc667e10ecb10ed04ecd63148d8a8f001695",
     "size": 601953
    },
-   "assets/manifold-CfO5ViFB.js": {
-    "sha256": "11c70d5d3130c6abe98b7b30aefea98e0da97adc82eea4d18f3461964cc9226a",
+   "assets/manifold-Dfr9GIRP.js": {
+    "sha256": "fce9b0068f6cfaef58ef20f03560232dc4779d9e9001dc65d26d748df206f66a",
     "size": 46577
    },
    "assets/manifold-DloR7K4w.js": {
     "sha256": "67537f6bf9311166a9501f30875648d2f215ddd9154705c0921c0c6f05eb960a",
     "size": 82
    },
-   "assets/opentype-Bs_QXWF0.js": {
-    "sha256": "0ab0060d120f189b167c4e79b905dae4239447ea466d457932ec48637e8b1939",
+   "assets/opentype-DL7sCc9r.js": {
+    "sha256": "85384b42f0039e917abad966cc227d4bb551cbb99c8f9ba75a7ee4852312bf55",
     "size": 240585
    },
    "assets/ort-wasm-simd-threaded-qh98TCA_.wasm": {
@@ -263,29 +268,325 @@
     "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
     "size": 20260
    },
-   "assets/web-DgT3Mu6G.js": {
-    "sha256": "99125ea661f798e4112a98791876d3679afbedfdb13b5895a31a86e147725931",
+   "assets/web-BUlcqQb9.js": {
+    "sha256": "f31493af41f5a94ea70a7d772299558568b1aa339672411e975f1d539848ecfb",
     "size": 8438
    },
-   "assets/web-DvO55Ix4.js": {
-    "sha256": "ad1db9de507e3ac4141bc3a9a58807dee1111d701030eadab601d628694175af",
+   "assets/web-Doyq0ml-.js": {
+    "sha256": "96f4402ecafce86f320bcdc8ea2281d9e6e91f62655b76cf7b64bdfa38f74dc0",
     "size": 365
-   },
-   "assets/__vite-browser-external-B1ImPWpU.js": {
-    "sha256": "73fcde45a5ad1d463df2032007a5af9480acc73c67bea6942a3bf740d0f91b19",
-    "size": 92
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
     "sha256": "f53e17ab36a85348abc921608c777fad797736945733bf9adeda2a1562c5fc3f",
     "size": 112
+   },
+   "assets/__vite-browser-external-kaHS9GgV.js": {
+    "sha256": "5937b44ca97010eb1c419f6e04ac89925b5202960ec0bd35af572b81be975059",
+    "size": 92
+   },
+   "demos/boat.vertexa": {
+    "sha256": "c2c8b390ee6a874e470cc7ff27b8894e65bf5bd45e9c23ac8ddc7ae1ff39998b",
+    "size": 518311
+   },
+   "demos/boat.webp": {
+    "sha256": "84a9605dbc066f456cfaa22ae03e53a34d27dd7547c81b617d647e9d7ae44743",
+    "size": 8478
+   },
+   "demos/car.vertexa": {
+    "sha256": "86e5e5b99172ba13b240326574549d67e849b58e9253d2d0f2384a19a4cbb0fc",
+    "size": 744697
+   },
+   "demos/car.webp": {
+    "sha256": "4289d8aefa52e1efe48758dd21bc966f1d35b7844c8f9d5ecee17059d20b06b9",
+    "size": 11324
+   },
+   "demos/gears.vertexa": {
+    "sha256": "115a266a79316d7d64d8aff3d68bd3832c46b05c525b40ffccc2bda29c9e083a",
+    "size": 82566
+   },
+   "demos/gears.webp": {
+    "sha256": "cac8422d277382ef9cc5b8aa3ba8aca57166c8c8ea525103c403aff3214fdf3c",
+    "size": 8362
+   },
+   "demos/hills.vertexa": {
+    "sha256": "9e0ea77be8caaf038008dc97d7d7e8a131b2d605b2873b37bfe202e1f2aaa043",
+    "size": 90368
+   },
+   "demos/hills.webp": {
+    "sha256": "c4f6eec23efeaac5b7015c9f8a191050bf2a7c5e32e8ac205cfce19681068ca6",
+    "size": 6116
+   },
+   "demos/house.vertexa": {
+    "sha256": "d0ea1b94e6a041b71378ecffb12af24b222ddf61b62fae5e774f62305928ee4e",
+    "size": 113226
+   },
+   "demos/house.webp": {
+    "sha256": "9fbfc87be467ee1518c59f4012330ec792f40ca607282587d638126d2b39509a",
+    "size": 9008
+   },
+   "demos/index.json": {
+    "sha256": "b7966ea771abf35bc7c29ed501ec79650a2d59221cc97ce9adafd37c16c66a8e",
+    "size": 1532
+   },
+   "demos/lamp.vertexa": {
+    "sha256": "2fb165f43efe038b370830b91a9f53549858c3bfab2d7082f64ea463bc69ee6e",
+    "size": 164082
+   },
+   "demos/lamp.webp": {
+    "sha256": "43174c417a490f99704c083cb6cdd5c05f4fae5334fd7fb391d2d9883a652f60",
+    "size": 5344
+   },
+   "demos/mug.vertexa": {
+    "sha256": "8d1cf472d8966f24624d34e92ea44eb79be4879c119b22e033546f4728668a21",
+    "size": 215030
+   },
+   "demos/mug.webp": {
+    "sha256": "09b59ab9801a7720a25c8f90bf12e6f1e0b66ab8b0c2bad9c6bc0f5006dcd498",
+    "size": 6542
+   },
+   "demos/plane.vertexa": {
+    "sha256": "ac850848056b6be15a519808a84f477da3ba7a3e0d28cecb925ef23bfe1f4124",
+    "size": 375178
+   },
+   "demos/plane.webp": {
+    "sha256": "a2aa473d484cf9bc756a008e3d9462222e844c7ba21ffb0581c68c2f035178a4",
+    "size": 8654
+   },
+   "demos/plate.vertexa": {
+    "sha256": "d22c8bdfa0ccab9a649dabca5bb58728054d1380c3d078d9ca42ed926a812f60",
+    "size": 81219
+   },
+   "demos/plate.webp": {
+    "sha256": "e5c7bff6738804e69cee50da44cee46948917eef6983050048c534e6f3929c89",
+    "size": 5292
+   },
+   "demos/queen.vertexa": {
+    "sha256": "4480a778c2356cefd54a97180aaefd065f23b30c3a4b8004769958fa7658fb68",
+    "size": 478833
+   },
+   "demos/queen.webp": {
+    "sha256": "c3b2fc6e2e84bd3bbbb053d3a0cc036c228163c2ce5b7b2333a00609b1815319",
+    "size": 4906
+   },
+   "demos/robot.vertexa": {
+    "sha256": "809b08ab07d6c37f45d8524bd02ce6fbc3cf6dbe5454b3472182f01453598708",
+    "size": 393546
+   },
+   "demos/robot.webp": {
+    "sha256": "c8b3dc2b40a57ffd8632693d629985f9ef9f5ea7a399c0d42e41d0ed5c8c9e20",
+    "size": 6432
+   },
+   "demos/rocket.vertexa": {
+    "sha256": "21e96463f39baff11ebee08d9b5ffd05eb38d34df7b9605919927f03f51180e1",
+    "size": 177404
+   },
+   "demos/rocket.webp": {
+    "sha256": "d394dc2ddd51e1e576c324644f0f5efe148a7d2b264d1e04ffc48b1d38da48c2",
+    "size": 5280
+   },
+   "demos/sofa.vertexa": {
+    "sha256": "e6b0dd100a8afe82cc2e834d54e82ab0ffff05e8bae8155323f4a8c622360569",
+    "size": 303945
+   },
+   "demos/sofa.webp": {
+    "sha256": "fbabba89e54da75463cdec1ce6990e15dccce85cfff90dce0e06f97f524a84ca",
+    "size": 6116
+   },
+   "demos/table.vertexa": {
+    "sha256": "5e34c2ba805bd074fcdc469179c58d8d0b9cdb5cd5bf6ecd124dd6c2bb1fe83e",
+    "size": 95612
+   },
+   "demos/table.webp": {
+    "sha256": "dfd02cb3db60cc962c5af0af7f57f52d8fdf7cae90b4306849e3adc5ce4dda96",
+    "size": 6526
+   },
+   "demos/tower.vertexa": {
+    "sha256": "e98bc0c137c078a4288b092172258fd6f7cc1faf78b6e8141f42810c42470ce3",
+    "size": 55668
+   },
+   "demos/tower.webp": {
+    "sha256": "4817ebd316c76af404dc6ce99e3ba3d2a207c710658f0601d9f9879db4079f9f",
+    "size": 3980
+   },
+   "demos/vase.vertexa": {
+    "sha256": "8953ccb1ce6709397c9ca544fd76afeadde3caa1272d873351cf7438abf510e5",
+    "size": 181214
+   },
+   "demos/vase.webp": {
+    "sha256": "c6284548f5479f96ab43cd53c1f27d829f78ab340155fa433dc15e29bcae1ab0",
+    "size": 4816
+   },
+   "guide/bo1.webp": {
+    "sha256": "b3089576061633a3d7f61af095637a311c98f186ab74515a9ce8c1323cfd8d40",
+    "size": 22984
+   },
+   "guide/bo2.webp": {
+    "sha256": "8a85e47b2ba3c50f747819bc2cc91c984bb86a2d667fd841a6061299e0fb2762",
+    "size": 22964
+   },
+   "guide/bo3.webp": {
+    "sha256": "20c8801894c2c465ef2c263b5f7addf31bf956e71d73f5edcae6184df1351461",
+    "size": 26014
+   },
+   "guide/bo4.webp": {
+    "sha256": "3c147451f3a47202fe2fb61e141212c969e2c616ddceb5413152c0ba84919b68",
+    "size": 28144
+   },
+   "guide/bo5.webp": {
+    "sha256": "520c6b81019efbed631ba1dbbff4eddd909c7656a715cc088692ab1a7ddc247e",
+    "size": 29658
+   },
+   "guide/bo6.webp": {
+    "sha256": "8350fa26fc7167c76f9ddcc6a7fcd678fb48d1eb530bacfe276ac99bfd611b9d",
+    "size": 14426
+   },
+   "guide/ca1.webp": {
+    "sha256": "0cfbcc9ef135022c90af1bf0d8f3df605069bf518c20d3e07fea06b28c8a8a38",
+    "size": 20716
+   },
+   "guide/ca2.webp": {
+    "sha256": "1666549d9cf3dd997254dfa9d3f9e1b409bd7a55bcf2f4c72bf17425a2f14f73",
+    "size": 24346
+   },
+   "guide/ca3.webp": {
+    "sha256": "5f66afcf5ee8aa338363226639a2975bd5be50027c07c01a68788ef66fef8aa2",
+    "size": 25802
+   },
+   "guide/ca4.webp": {
+    "sha256": "5a2a176d73715ac198959c7e7bf29955d5d0c705401a83d16a21fb82a2869baf",
+    "size": 34206
+   },
+   "guide/ca5.webp": {
+    "sha256": "6d5b2893401491855271804c61b8a84f39a0db9419071bbda8be8f375ce68e90",
+    "size": 33624
+   },
+   "guide/ca6.webp": {
+    "sha256": "816794c40a0bec2107c8ceed304e495ad31e3a387a62e5fcd66d62d0c89dd849",
+    "size": 20670
+   },
+   "guide/cut1.webp": {
+    "sha256": "5cfb6652b5fbf0995ea04977482af70aaf30e643cf083a25b617985c51607a3b",
+    "size": 21566
+   },
+   "guide/cut2.webp": {
+    "sha256": "9b8dc62cbdda3324935440cbdcfc81bf6b6104b8411761e69f083f88bd70b1d7",
+    "size": 19914
+   },
+   "guide/flat1.webp": {
+    "sha256": "4a8e89a8470f81e852d1623e9b4ef694d44f88d275f8eba4831696d39a86ed3c",
+    "size": 25246
+   },
+   "guide/flat2.webp": {
+    "sha256": "d158126bc5a336672cedd6c522b77df0add702be26260612ae4a32c08a2910c4",
+    "size": 26776
+   },
+   "guide/guide.json": {
+    "sha256": "6551ea3199af610ad3a1d23ba840a8b520c299f8cd550f442d5214f82def9bce",
+    "size": 18415
+   },
+   "guide/guide.pdf": {
+    "sha256": "89b892b69038041dc89388d6add16f37f1c1e74c2732d89407e6c302b8fb0b75",
+    "size": 2914755
+   },
+   "guide/hills.webp": {
+    "sha256": "1f04281d7bcaa77d66c7932b08cd45d437dc864be0fc6425714914c8a9a9ec90",
+    "size": 22368
+   },
+   "guide/mug.webp": {
+    "sha256": "6990316d217e7c1917d6c95325c3bfa991677600e0fd428a3733154767ca0c51",
+    "size": 25016
+   },
+   "guide/pl1.webp": {
+    "sha256": "25fbd4c1ee525e6b748352df106840db63faf62289f7a09db5ffe3c22b8e7844",
+    "size": 21488
+   },
+   "guide/pl2.webp": {
+    "sha256": "d9b83fa4752a6c5ee97d1dbe8b53e650f0700476723cb930337eebbc2c23ccff",
+    "size": 20814
+   },
+   "guide/pl3.webp": {
+    "sha256": "1f4d2abab0a95788758d43b5b122ae33a5ce6a486e99f7467009ec464f0d2e94",
+    "size": 26446
+   },
+   "guide/pl4.webp": {
+    "sha256": "ba3da0982779b26a587a6352ae6b45a54db4c94e0a9a9f26ca58233d44df6ad0",
+    "size": 26716
+   },
+   "guide/pl5.webp": {
+    "sha256": "dd4520f62cb251d9f56f5f7f6385029ee51b94085c49e67bd728eed32ae85372",
+    "size": 27180
+   },
+   "guide/pl6.webp": {
+    "sha256": "de25bdaaee3cb753d6ef9a3977057ea1c7c864de675a1f11d5c58d0ec08be497",
+    "size": 14626
+   },
+   "guide/robot.webp": {
+    "sha256": "e608d84bd432ca4716e3cfc89b9de0853606749109ff6d0208937b713339c413",
+    "size": 22494
+   },
+   "guide/rocket.webp": {
+    "sha256": "299b15d77fd92ea4eaadd3e4a3acfd426506f75811fb25d7d3d83ad2c76503cf",
+    "size": 20282
+   },
+   "guide/round.webp": {
+    "sha256": "e6a448faf610d9479f87867d25d06338a3bd4989296de70ce8a03b0f881a4a2a",
+    "size": 23212
+   },
+   "guide/shapes.webp": {
+    "sha256": "ec3cbe255213dcfbd035614837389ba3dc6aec9c3696247ab0b4c518255d0ee5",
+    "size": 29218
+   },
+   "guide/smooth.webp": {
+    "sha256": "1c45d6e6a54d6bf423bd84743479caeed02a577e05a7866a2dda515cbec49f34",
+    "size": 21768
+   },
+   "guide/stretch.webp": {
+    "sha256": "5fa3135dfc866836743198a88052dd1196b8d0462ddfcb79d3832db755a663fd",
+    "size": 21330
+   },
+   "guide/table.webp": {
+    "sha256": "8ba96f3af7dd4596dd6d29ec166817811a095ba7c5d06e14b6769604a379b090",
+    "size": 24998
+   },
+   "guide/taper.webp": {
+    "sha256": "334b14244fbe62f06b0152f7c3ee8e2249e83d922dd74bd53756eda8c8350da2",
+    "size": 22126
+   },
+   "guide/twist1.webp": {
+    "sha256": "af61eabb7dc007be719e910ac8f106ba4948beb8d4b80238a5ac66dad1501a5d",
+    "size": 20012
+   },
+   "guide/twist2.webp": {
+    "sha256": "125cc8c8fd1bba6144ccaa90657e257f79332b845b7fcce01b4730cc3ffe9e19",
+    "size": 18216
+   },
+   "guide/ui-create.webp": {
+    "sha256": "090504894f0fbf28f0b814fb2aa5dd2d39f5924d95b8f8265656086ccee46b06",
+    "size": 58500
+   },
+   "guide/ui-demos.webp": {
+    "sha256": "281b034cf897fb359391bbdd09d8a223dda6e2cc820b92d412848eb83abb4c3a",
+    "size": 39002
+   },
+   "guide/ui-select.webp": {
+    "sha256": "7b5277776fc34ed08e4ddbdba54941ab6abf0ac8793401c426e278d826b4ec8b",
+    "size": 59626
+   },
+   "guide/vase1.webp": {
+    "sha256": "fb39057cb00661fb22f74d1c7521545f453b17e3fb6e98bcfb2e0970042afba1",
+    "size": 20234
+   },
+   "guide/vase2.webp": {
+    "sha256": "8fefebb1acfd6b74034ecd70c23494397dd04bb963adad9540083012989dae5e",
+    "size": 19102
    },
    "icon-512.png": {
     "sha256": "52371dc9634aab0a37ed9455b4296b6ae687b6bfccc59b433fa735a4c09df2ec",
     "size": 84044
    },
    "index.html": {
-    "sha256": "c22e4f517cbe0056f4522630b5177165003ebdf095b346d7de0ccaaf9544e776",
-    "size": 12973
+    "sha256": "90dc03c4a5ec243e8e6861836536a301e326085283e8fd59446be48f81a504b1",
+    "size": 13140
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -334,8 +635,8 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.49/Vertexa3DPro-1.0.49.apk",
-  "size": 16100114,
-  "sha256": "5b826c769810103be43b9eaca9c5b95dd11b798ef88ff8a40d5a6c63d5f01c35"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.50/Vertexa3DPro-1.0.50.apk",
+  "size": 22977741,
+  "sha256": "183c25ce201bef4dcd7004f9da6eabfbeadd0af4231f1af739ab575879f5b643"
  }
 }

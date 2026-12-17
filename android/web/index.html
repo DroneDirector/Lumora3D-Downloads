@@ -9,9 +9,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<title>Vertexa 3D Pro</title>
-  <script type="module" crossorigin src="./assets/index-DUt-s3c4.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DA9cC8gT.css">
+<title>Vertexa 3D Pro</title>
+  <script type="module" crossorigin src="./assets/index-CBLO1Ah4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-TdCssLXb.css">
 </head>
 <body>
 <div class="blobs"><i></i><i></i><i></i></div>
@@ -34,6 +34,7 @@
   <div class="tb-group">
     <button class="btn" id="b-open" title="Open model, folder, ZIP or project (Ctrl+O)"><span class="ic" data-i="open"></span><span class="lbl">Open</span></button>
     <button class="ibtn" id="b-net" title="Browse the network (NAS, other PCs)"><span class="ic" data-i="network"></span></button>
+    <button class="ibtn" id="b-demo" title="Demo files: finished models that come with the app"><span class="ic" data-i="demos"></span></button>
     <button class="ibtn" id="b-save" title="Save project (Ctrl+S)"><span class="ic" data-i="save"></span></button>
     <button class="btn ghost" id="b-export" title="Export (Ctrl+E)"><span class="ic" data-i="export"></span><span class="lbl">Export</span></button>
     <button class="ibtn" id="b-print" title="3D print: check and send to printer (Ctrl+P)"><span class="ic" data-i="printer3d"></span></button>
@@ -96,6 +97,7 @@
         <button class="btn ghost" id="w-zip"><span class="ic" data-i="zip"></span>Open ZIP</button>
         <button class="btn ghost" id="w-project"><span class="ic" data-i="star"></span>Open project</button>
         <button class="btn ghost" id="w-net"><span class="ic" data-i="network"></span>Network</button>
+        <button class="btn ghost" id="w-demo"><span class="ic" data-i="demos"></span>Demo files</button><button class="btn ghost" id="w-guide"><span class="ic" data-i="book"></span>Guide book</button>
       </div>
       <div class="formats" id="w-formats"></div>
       <div id="autosave-card" class="hidden"></div>
@@ -184,6 +186,6 @@
 <input type="file" id="folder-input" webkitdirectory multiple hidden>
 <input type="file" id="zip-input" accept=".zip,.rar,.7z,.tar,.tgz,.gz,.tbz2,.bz2,.txz,.xz,application/zip" hidden>
 <input type="file" id="project-input" accept=".vertexa,.lumora" hidden>
-<input type="file" id="hdr-input" accept=".hdr,.exr" hidden>
+<input type="file" id="hdr-input" accept=".hdr,.exr" hidden>
 </body>
 </html>

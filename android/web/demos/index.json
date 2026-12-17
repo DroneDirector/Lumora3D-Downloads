@@ -1,0 +1,82 @@
+[
+ {
+  "id": "car",
+  "name": "Car",
+  "about": "Body, windows, doors, wheels and lights"
+ },
+ {
+  "id": "plane",
+  "name": "Propeller plane",
+  "about": "High wing, fuselage and tail"
+ },
+ {
+  "id": "boat",
+  "name": "Motor boat",
+  "about": "Hull, seats and outboard motor"
+ },
+ {
+  "id": "rocket",
+  "name": "Rocket",
+  "about": "Outlines, fins and a window"
+ },
+ {
+  "id": "robot",
+  "name": "Robot",
+  "about": "Round edges and simple shapes"
+ },
+ {
+  "id": "house",
+  "name": "House with garden",
+  "about": "Walls, roof, windows and trees"
+ },
+ {
+  "id": "sofa",
+  "name": "Sofa",
+  "about": "Soft cushions with round edges"
+ },
+ {
+  "id": "lamp",
+  "name": "Table lamp",
+  "about": "Glazed foot and a glowing shade"
+ },
+ {
+  "id": "queen",
+  "name": "Chess queen",
+  "about": "One smooth surface, many rings"
+ },
+ {
+  "id": "mug",
+  "name": "Mug",
+  "about": "A pipe with a curved handle"
+ },
+ {
+  "id": "vase",
+  "name": "Vase",
+  "about": "A surface through six circles"
+ },
+ {
+  "id": "tower",
+  "name": "Twisted tower",
+  "about": "Seven squares, each turned a little"
+ },
+ {
+  "id": "table",
+  "name": "Table",
+  "about": "Tapered legs and a round top edge"
+ },
+ {
+  "id": "gears",
+  "name": "Two gears",
+  "about": "Teeth that fit into each other"
+ },
+ {
+  "id": "plate",
+  "name": "Machine plate",
+  "about": "Holes cut with exact sizes"
+ },
+ {
+  "id": "hills",
+  "name": "Green hills",
+  "about": "Shaped like clay with Soft move"
+ }
+]

@@ -1,5 +1,20 @@
 [
   {
+    "version": "1.0.50",
+    "date": "2026-12-17",
+    "items": [
+      "Demo files: 16 finished models come with the app, each with a picture: car, propeller plane, motor boat, rocket, robot, house, sofa, lamp, chess queen and more. They work without internet",
+      "Guide book inside the app: 15 chapters with pictures about every tool, standard and advanced shapes, and how to build a car, a small propeller plane and a motor boat step by step",
+      "The guide book can be saved as a PDF",
+      "A short tour at the first start shows where everything is; stop it, skip it or switch it off, and start it again from Settings, Guide and tour",
+      "A second short tour for the building tools opens with your first own model",
+      "Select, Place and turn: type the exact place and angle of a part",
+      "Colours of your own models look the way you picked them, no longer washed out",
+      "Choosing a ready-made shape with no model open now starts a new model",
+      "Fixed: own models with renamed parts open again with every part in its place and with its name, also projects saved earlier"
+    ]
+  },
+  {
     "version": "1.0.49",
     "date": "2026-12-17",
     "items": [

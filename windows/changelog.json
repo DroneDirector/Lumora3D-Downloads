@@ -1,5 +1,20 @@
 [
   {
+    "version": "1.0.52",
+    "date": "2026-12-18",
+    "items": [
+      "Choose many at once: All (Ctrl+A), a whole ring of lines with a double-click, Grow and Shrink, and a frame that can leave out what is hidden behind the part",
+      "Direction locks: Move, Turn, Scale and Soft move work in every direction; lock X, Y or Z with one tap so it cannot change, and Unlock all frees them again",
+      "Coloured direction arrows on the chosen part, locked directions grey with a padlock",
+      "Axis lines button right beside Four views: shows or hides the X, Y and Z lines and the arrows with one click",
+      "All eight panel tabs are always in view, in two rows",
+      "The Recent list no longer shows the same file twice when Android's file picker names it in another way",
+      "Windows: a colour look goes into very big textures (16k) a strip at a time, at full size, without needing a second full copy in memory",
+      "Fewer triangles: All parts now says why when the model only has parts drawn in the app",
+      "Guide book: a new chapter about choosing many and locking directions, also in the PDF"
+    ]
+  },
+  {
     "version": "1.0.51",
     "date": "2026-12-18",
     "items": [

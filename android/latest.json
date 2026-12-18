@@ -1,9 +1,24 @@
 {
- "version": "1.0.51",
- "nativeVersion": "1.0.51",
+ "version": "1.0.52",
+ "nativeVersion": "1.0.52",
  "date": "2026-12-18",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.52",
+   "date": "2026-12-18",
+   "items": [
+    "Choose many at once: All (Ctrl+A), a whole ring of lines with a double-click, Grow and Shrink, and a frame that can leave out what is hidden behind the part",
+    "Direction locks: Move, Turn, Scale and Soft move work in every direction; lock X, Y or Z with one tap so it cannot change, and Unlock all frees them again",
+    "Coloured direction arrows on the chosen part, locked directions grey with a padlock",
+    "Axis lines button right beside Four views: shows or hides the X, Y and Z lines and the arrows with one click",
+    "All eight panel tabs are always in view, in two rows",
+    "The Recent list no longer shows the same file twice when Android's file picker names it in another way",
+    "Windows: a colour look goes into very big textures (16k) a strip at a time, at full size, without needing a second full copy in memory",
+    "Fewer triangles: All parts now says why when the model only has parts drawn in the app",
+    "Guide book: a new chapter about choosing many and locking directions, also in the PDF"
+   ]
+  },
   {
    "version": "1.0.51",
    "date": "2026-12-18",
@@ -151,23 +166,10 @@
     "Turning point: set where a part turns, or draw a hinge line and turn it like a flap. The point is kept in projects and in GLB and GLTF files",
     "A cut with a gap around a protected place now closes all its edges"
    ]
-  },
-  {
-   "version": "1.0.40",
-   "date": "2026-12-16",
-   "items": [
-    "New Cut tool (Tools): draw a line on the model and it becomes its own part, cut exactly along the line",
-    "Draw with points, a curve, freehand, a rectangle, an ellipse, or the flap shape: two taps on the rear edge of a wing",
-    "The cut edges are closed on both sides, and the pictures on the model stay exactly where they were",
-    "Choose how deep: through everything, the nearest object, one wall or only the surface, with a start and a stop depth",
-    "The same cut on the other side in one go, a gap around the part, snapping to corners and edges, and straight lines in steps of 45°",
-    "Orange shows exactly what will be cut. Points can be moved, with a magnifier beside your finger",
-    "Cuts can be undone and redone, work on models with bones, and are kept in projects"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.51/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.52/android/web/",
   "files": {
    "assets/arcWorker-jEJ_HWvW.js": {
     "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
@@ -205,36 +207,36 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-BszXIEaJ.js": {
-    "sha256": "9cd172135feb70632f23480091fb5d77ccb7c68003fb257cdc2bec5c22713fcd",
+   "assets/esm-DJws8eQ8.js": {
+    "sha256": "e03a4c1a13ad4395da7a1dc9570c995a845d89193bd7413d22bf37113aab17bc",
     "size": 331
    },
-   "assets/index-Bul_JJUz.js": {
-    "sha256": "ecbc99040f0f0bb466342ada09a2fd9c53cb452c5a17d58130266552b96d6419",
-    "size": 2815415
+   "assets/index-Dv5iBO5M.js": {
+    "sha256": "584fe1516ae7813682304743a0e91e8e2e36465267df6ee42b38f58ed70e191e",
+    "size": 2823056
    },
-   "assets/index-TdCssLXb.css": {
-    "sha256": "b0aac7b33faf3a47c5f9659e54051e6000108c3418e7957cb359251917e2ffaf",
-    "size": 92562
+   "assets/index-wMgmPKG-.css": {
+    "sha256": "beed23086002aea39d1c72be294a360521b5f82322990f9c799ddf17c99bfa41",
+    "size": 92959
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
     "size": 1002547
    },
+   "assets/manifold-bF8Ci9-h.js": {
+    "sha256": "f95d2bdee91303b7a1ecd42f66f4ccb9b1de457b15cc3594f4c9a1f7aa22a9ee",
+    "size": 46577
+   },
    "assets/manifold-BjgfFrW-.wasm": {
     "sha256": "9d749c9e04e6c2af502f2748b4f2fc667e10ecb10ed04ecd63148d8a8f001695",
     "size": 601953
-   },
-   "assets/manifold-D5BaHyeX.js": {
-    "sha256": "94a5376b472526c585c3f954c54ceda669e1fa727a23aafcf0549710b78ff20d",
-    "size": 46577
    },
    "assets/manifold-DloR7K4w.js": {
     "sha256": "67537f6bf9311166a9501f30875648d2f215ddd9154705c0921c0c6f05eb960a",
     "size": 82
    },
-   "assets/opentype-BibOWc_N.js": {
-    "sha256": "4800d2469d58cab27ad0ff58df5cf2979e724038545efa4a542ef9bd8055df70",
+   "assets/opentype-BgnbA6cO.js": {
+    "sha256": "c745696253877d5bfc4aa327bdc24f1d152a522c841ebd551485c197a31b16be",
     "size": 240585
    },
    "assets/ort-wasm-simd-threaded-qh98TCA_.wasm": {
@@ -265,16 +267,16 @@
     "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
     "size": 20260
    },
-   "assets/web-BjN2e6qd.js": {
-    "sha256": "fc9e30567e27bf34756d629eca3601686620cda72952c0ba5b2c9f4fc76755cf",
+   "assets/web-BzHaJjfE.js": {
+    "sha256": "d3988e14963ed0e920312861c031d48f8a1f24e3d68856068fb1d202220c5417",
     "size": 8438
    },
-   "assets/web-PGV3zUi1.js": {
-    "sha256": "4baaa3ec4b60a9918f9f1ff2cd2d54bbb8093b6f86699c0747a902de17e10610",
+   "assets/web-DcfC9MJS.js": {
+    "sha256": "dc865dacc36c2c3bab619f13e8cdf69c6dc5e23766a96765a35ed188ae3d584f",
     "size": 365
    },
-   "assets/__vite-browser-external-CcNdUvfZ.js": {
-    "sha256": "248ec472470951c3d0b0e656616b9d8cdba58d8a0ebec44fc9e19ac344fe91f0",
+   "assets/__vite-browser-external-B0oTkkXh.js": {
+    "sha256": "ec4bacd32324fe8df42a307b7fad6645e8e6dae70cb5322da05769beb5cc7ec4",
     "size": 92
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
@@ -461,6 +463,10 @@
     "sha256": "816794c40a0bec2107c8ceed304e495ad31e3a387a62e5fcd66d62d0c89dd849",
     "size": 20670
    },
+   "guide/choose.webp": {
+    "sha256": "14335e16f8870223208dc0495e31b3fe58101c99decbb2bbf27b0b99e9f05c94",
+    "size": 71878
+   },
    "guide/cut1.webp": {
     "sha256": "5cfb6652b5fbf0995ea04977482af70aaf30e643cf083a25b617985c51607a3b",
     "size": 21566
@@ -478,16 +484,20 @@
     "size": 26776
    },
    "guide/guide.json": {
-    "sha256": "70ae52153a4a80e50228461a89ac8fa7edfe4b9bc298e4f563be7289648e8bb4",
-    "size": 21489
+    "sha256": "ec253968ca41160008956204bc562b7270af4b080b531949c3e2c0a8a6e0b3c2",
+    "size": 23716
    },
    "guide/guide.pdf": {
-    "sha256": "a658998f5e5d1accd6cdfe22e9f7d61ada93edecb2633a16ff7e74df89467ed8",
-    "size": 2997277
+    "sha256": "1285a6224a89d78c76b132e7209a2bc864ad46fbd6987c21e1192a1656e6a471",
+    "size": 3319501
    },
    "guide/hills.webp": {
     "sha256": "1f04281d7bcaa77d66c7932b08cd45d437dc864be0fc6425714914c8a9a9ec90",
     "size": 22368
+   },
+   "guide/locks.webp": {
+    "sha256": "4f8a3ec2bba6b82867a885321325a8e04f829c628b1c7dc0ae58ef8231b71734",
+    "size": 57630
    },
    "guide/mug.webp": {
     "sha256": "6990316d217e7c1917d6c95325c3bfa991677600e0fd428a3733154767ca0c51",
@@ -586,8 +596,8 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "0aa13347ea523a0466934186118209718fe102282c9df3a01f9c6b6e3e2fff87",
-    "size": 13140
+    "sha256": "38f5596830887f70d4e7eb539bbffa7371468e86ba912de0ca5729678d03248c",
+    "size": 13490
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -636,8 +646,8 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.51/Vertexa3DPro-1.0.51.apk",
-  "size": 23105534,
-  "sha256": "4920c1602d0d24d7fa74ab0b73559199721d6266817b0910afc8b5ad259b8090"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.52/Vertexa3DPro-1.0.52.apk",
+  "size": 23495403,
+  "sha256": "62fe14b105547237c4f773a80a941e2c97b8d06395a1f22a3ceb298e8536f572"
  }
 }

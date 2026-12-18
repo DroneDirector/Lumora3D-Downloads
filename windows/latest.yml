@@ -1,8 +1,8 @@
-version: 1.0.51
+version: 1.0.52
 files:
-  - url: https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.51/Vertexa3DPro-Setup-1.0.51.exe
-    sha512: WMvkBfBahL++DycIf6e5b26T3NkUYKxwXxcLT2nJj7QjwD1fRd/mfj1CQgnL2We3C2gycUehJUB87sHW3aKqKQ==
-    size: 135602799
-path: https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.51/Vertexa3DPro-Setup-1.0.51.exe
-sha512: WMvkBfBahL++DycIf6e5b26T3NkUYKxwXxcLT2nJj7QjwD1fRd/mfj1CQgnL2We3C2gycUehJUB87sHW3aKqKQ==
-releaseDate: '2026-12-18T09:13:59.758Z'
+  - url: https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.52/Vertexa3DPro-Setup-1.0.52.exe
+    sha512: Isc2JYjPAw4Ms/BeXnh8xQMKrIfLmesgEmWwJ+SGWA3IMmg2Qf8ISNXu6hSZCdK1TEtRjrq73/UTsIfSnzuXww==
+    size: 136033592
+path: https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.52/Vertexa3DPro-Setup-1.0.52.exe
+sha512: Isc2JYjPAw4Ms/BeXnh8xQMKrIfLmesgEmWwJ+SGWA3IMmg2Qf8ISNXu6hSZCdK1TEtRjrq73/UTsIfSnzuXww==
+releaseDate: '2026-12-18T10:17:13.851Z'

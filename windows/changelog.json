@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.55",
+    "date": "2026-12-18",
+    "items": [
+      "The Move, Turn and Scale buttons under the view cube now also show in four views, sized to fit the active view, and stay there even when the views get small"
+    ]
+  },
+  {
     "version": "1.0.54",
     "date": "2026-12-18",
     "items": [

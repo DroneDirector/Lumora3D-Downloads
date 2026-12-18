@@ -1,9 +1,21 @@
 {
- "version": "1.0.52",
- "nativeVersion": "1.0.52",
+ "version": "1.0.53",
+ "nativeVersion": "1.0.53",
  "date": "2026-12-18",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.53",
+   "date": "2026-12-18",
+   "items": [
+    "Drag an X, Y or Z arrow on the chosen part to move it only along that direction",
+    "A round handle in the middle of the arrows moves the part freely in every direction (locked directions stay still)",
+    "Move, Turn and Scale buttons under the zoom buttons beside the view cube",
+    "Move, Turn and Scale are now also in the Shape tab of the tool strip",
+    "Export: when the last export folder has been deleted, the file goes to Documents with a short note instead of stopping",
+    "Guide: new steps for the arrows and the new buttons (also in the PDF)"
+   ]
+  },
   {
    "version": "1.0.52",
    "date": "2026-12-18",
@@ -153,23 +165,10 @@
     "Copy to the other side: the same outline on the other half, for the second door, wing or engine",
     "Settings, Files: remove the AI select files when you need the space"
    ]
-  },
-  {
-   "version": "1.0.41",
-   "date": "2026-12-16",
-   "items": [
-    "New Brush in the Cut tool: paint the area you want as its own part. Round, square, triangle or diamond brush, by polygons or by vertices, also through the model with X-ray",
-    "Erase takes away what you painted too much, Move drags the whole choice to another place",
-    "Protect: paint places in red and the cut goes around them, with a clean closed edge",
-    "Edit border: open a finished part again, add what is missing and erase what does not belong",
-    "Join: make one part of several. Connect removes the closing faces between them and joins the corners on the seam",
-    "Turning point: set where a part turns, or draw a hinge line and turn it like a flap. The point is kept in projects and in GLB and GLTF files",
-    "A cut with a gap around a protected place now closes all its edges"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.52/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.53/android/web/",
   "files": {
    "assets/arcWorker-jEJ_HWvW.js": {
     "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
@@ -207,36 +206,36 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-DJws8eQ8.js": {
-    "sha256": "e03a4c1a13ad4395da7a1dc9570c995a845d89193bd7413d22bf37113aab17bc",
+   "assets/esm-Dnh-lmhh.js": {
+    "sha256": "2d19ddbcb3210baf3ecc2c3fe0eaf6655b8455cdd4f4fa414a6f68871d0ed002",
     "size": 331
    },
-   "assets/index-Dv5iBO5M.js": {
-    "sha256": "584fe1516ae7813682304743a0e91e8e2e36465267df6ee42b38f58ed70e191e",
-    "size": 2823056
+   "assets/index-BhuDIv3d.css": {
+    "sha256": "4db2e22ca08b31fab732ba12ae78a72059d474626964afcfefb2ba4663e4a84a",
+    "size": 93644
    },
-   "assets/index-wMgmPKG-.css": {
-    "sha256": "beed23086002aea39d1c72be294a360521b5f82322990f9c799ddf17c99bfa41",
-    "size": 92959
+   "assets/index-CuRFXyF1.js": {
+    "sha256": "bb03343bf66f6e84b7f6f5e62db820f5ef31ce5bc6bbe8f6889fee8ec429bf5e",
+    "size": 2826882
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
     "size": 1002547
    },
-   "assets/manifold-bF8Ci9-h.js": {
-    "sha256": "f95d2bdee91303b7a1ecd42f66f4ccb9b1de457b15cc3594f4c9a1f7aa22a9ee",
-    "size": 46577
-   },
    "assets/manifold-BjgfFrW-.wasm": {
     "sha256": "9d749c9e04e6c2af502f2748b4f2fc667e10ecb10ed04ecd63148d8a8f001695",
     "size": 601953
+   },
+   "assets/manifold-CTdZ7b9B.js": {
+    "sha256": "d940164ef43462c2e14aa59917885afd29bca2bfbcad101b8c8b3d5119d20df2",
+    "size": 46577
    },
    "assets/manifold-DloR7K4w.js": {
     "sha256": "67537f6bf9311166a9501f30875648d2f215ddd9154705c0921c0c6f05eb960a",
     "size": 82
    },
-   "assets/opentype-BgnbA6cO.js": {
-    "sha256": "c745696253877d5bfc4aa327bdc24f1d152a522c841ebd551485c197a31b16be",
+   "assets/opentype-DdK_C4IE.js": {
+    "sha256": "eacc917e742f9e54b6655904ece5bd7592e7e7bb8c17f194c0ab07d681b31015",
     "size": 240585
    },
    "assets/ort-wasm-simd-threaded-qh98TCA_.wasm": {
@@ -267,16 +266,16 @@
     "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
     "size": 20260
    },
-   "assets/web-BzHaJjfE.js": {
-    "sha256": "d3988e14963ed0e920312861c031d48f8a1f24e3d68856068fb1d202220c5417",
-    "size": 8438
-   },
-   "assets/web-DcfC9MJS.js": {
-    "sha256": "dc865dacc36c2c3bab619f13e8cdf69c6dc5e23766a96765a35ed188ae3d584f",
+   "assets/web-BSKM9391.js": {
+    "sha256": "9de7c63338a95a3f4204562d61fbaebf2552108132d605ac3fc5cf40be5c588c",
     "size": 365
    },
-   "assets/__vite-browser-external-B0oTkkXh.js": {
-    "sha256": "ec4bacd32324fe8df42a307b7fad6645e8e6dae70cb5322da05769beb5cc7ec4",
+   "assets/web-DTQniQD4.js": {
+    "sha256": "e8bc4216416550fe4bd3915f123d8ebc5d7dbdf094ddb7eec817df338c2c93f0",
+    "size": 8438
+   },
+   "assets/__vite-browser-external-CAqwOdUP.js": {
+    "sha256": "d3b9feeea390334cf55f455578521803a32d1bdd8ef564b3dd90d0bf7a2e59d3",
     "size": 92
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
@@ -415,6 +414,10 @@
     "sha256": "c6284548f5479f96ab43cd53c1f27d829f78ab340155fa433dc15e29bcae1ab0",
     "size": 4816
    },
+   "guide/arrows.webp": {
+    "sha256": "9f7e1a43683a4f13c20a16ca780a6f1b7774ca59bc67fbfdd0b195a53e2e3e6f",
+    "size": 55508
+   },
    "guide/bo1.webp": {
     "sha256": "b3089576061633a3d7f61af095637a311c98f186ab74515a9ce8c1323cfd8d40",
     "size": 22984
@@ -484,12 +487,12 @@
     "size": 26776
    },
    "guide/guide.json": {
-    "sha256": "ec253968ca41160008956204bc562b7270af4b080b531949c3e2c0a8a6e0b3c2",
-    "size": 23716
+    "sha256": "66f8af1ab2003e9a7837db98959ee8b313ef742d54048d410e58471dfa3d37dd",
+    "size": 24572
    },
    "guide/guide.pdf": {
-    "sha256": "1285a6224a89d78c76b132e7209a2bc864ad46fbd6987c21e1192a1656e6a471",
-    "size": 3319501
+    "sha256": "09ef2ffbc31e1f394caf7de4956c1a05a9abe1cd17792c5c36d5253c0b958e1c",
+    "size": 3464181
    },
    "guide/hills.webp": {
     "sha256": "1f04281d7bcaa77d66c7932b08cd45d437dc864be0fc6425714914c8a9a9ec90",
@@ -596,7 +599,7 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "38f5596830887f70d4e7eb539bbffa7371468e86ba912de0ca5729678d03248c",
+    "sha256": "2eda5573a162b89580f3002b31ef08cfa9d9e98769706daf1f97e8437261722b",
     "size": 13490
    },
    "libs/basis/basis_transcoder.js": {
@@ -646,8 +649,8 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.52/Vertexa3DPro-1.0.52.apk",
-  "size": 23495403,
-  "sha256": "62fe14b105547237c4f773a80a941e2c97b8d06395a1f22a3ceb298e8536f572"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.53/Vertexa3DPro-1.0.53.apk",
+  "size": 23666976,
+  "sha256": "25d2bb4ac50b6cec0347d869880c4f6b3fd6d750163e8f7e818d4cd35daf5166"
  }
 }

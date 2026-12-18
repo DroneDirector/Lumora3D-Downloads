@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.0.53",
+    "date": "2026-12-18",
+    "items": [
+      "Drag an X, Y or Z arrow on the chosen part to move it only along that direction",
+      "A round handle in the middle of the arrows moves the part freely in every direction (locked directions stay still)",
+      "Move, Turn and Scale buttons under the zoom buttons beside the view cube",
+      "Move, Turn and Scale are now also in the Shape tab of the tool strip",
+      "Export: when the last export folder has been deleted, the file goes to Documents with a short note instead of stopping",
+      "Guide: new steps for the arrows and the new buttons (also in the PDF)"
+    ]
+  },
+  {
     "version": "1.0.52",
     "date": "2026-12-18",
     "items": [

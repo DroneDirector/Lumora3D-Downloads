@@ -1,9 +1,22 @@
 {
- "version": "1.0.50",
- "nativeVersion": "1.0.50",
- "date": "2026-12-17",
+ "version": "1.0.51",
+ "nativeVersion": "1.0.51",
+ "date": "2026-12-18",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.51",
+   "date": "2026-12-18",
+   "items": [
+    "Spin an outline: turn half an outline around an axis for vases, bottles and wheels",
+    "Repeat in a row or circle: many copies at once, along X, Y or Z or around a circle",
+    "Hollow out: an even wall inside, outside or half and half, with open faces where you want them",
+    "Fewer triangles: lighter models with the same look, keeping textures, colours, bones and shape keys",
+    "Lay out and bake textures: a new flat layout and one baked picture per part, 512 to 4096 pixels, or a second layout for light maps",
+    "Sculpting: brushes that raise, inflate, smooth, flatten, pinch and grab, with Shift for the opposite and the same on both sides if you like",
+    "Guide book: three new chapters about these tools, also in the PDF"
+   ]
+  },
   {
    "version": "1.0.50",
    "date": "2026-12-17",
@@ -151,26 +164,10 @@
     "Orange shows exactly what will be cut. Points can be moved, with a magnifier beside your finger",
     "Cuts can be undone and redone, work on models with bones, and are kept in projects"
    ]
-  },
-  {
-   "version": "1.0.39",
-   "date": "2026-12-16",
-   "items": [
-    "The file window shows a small picture of each model, in the list and in tiles. Bigger models get theirs when you open them. Switch it off in Settings, Files",
-    "The file window can be sorted by name, date, size or type from a menu, also in tiles and on the phone",
-    "Parts can be renamed: the Rename button, F2, or the part's own section in Transform",
-    "Save part: one chosen part becomes its own file, in every format",
-    "A bar shows how many parts are hidden, with Undo hide and Show all",
-    "New export format, STL per part: every part as its own STL file in one ZIP",
-    "Point clouds can be coloured by the file, by height or in one colour (View, Surfaces). What you see is also exported",
-    "Info has a load report: what was read, what was not found and how long it took. It can be copied",
-    "Fixed: models with animation or bones lost their movement in GLB and GLTF exports. They now keep it with the looks “Changed materials” and “Only material changes”",
-    "Fixed: on an upright phone the animation bar was behind the panel"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.50/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.51/android/web/",
   "files": {
    "assets/arcWorker-jEJ_HWvW.js": {
     "sha256": "82d4300cdf41db207780a29f00ac1b38eafda14d65e8bef9e0f75e1020afee62",
@@ -208,13 +205,13 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-CYXe2TcB.js": {
-    "sha256": "e1cd46606035a122ea273236eb8fce35db0552e2cd5984be561d5d43815a9a95",
+   "assets/esm-BszXIEaJ.js": {
+    "sha256": "9cd172135feb70632f23480091fb5d77ccb7c68003fb257cdc2bec5c22713fcd",
     "size": 331
    },
-   "assets/index-CBLO1Ah4.js": {
-    "sha256": "b5c63472f65f2cfd6df647388624a34874041402ec3f5ad12506101fcbd9954f",
-    "size": 2728498
+   "assets/index-Bul_JJUz.js": {
+    "sha256": "ecbc99040f0f0bb466342ada09a2fd9c53cb452c5a17d58130266552b96d6419",
+    "size": 2815415
    },
    "assets/index-TdCssLXb.css": {
     "sha256": "b0aac7b33faf3a47c5f9659e54051e6000108c3418e7957cb359251917e2ffaf",
@@ -228,16 +225,16 @@
     "sha256": "9d749c9e04e6c2af502f2748b4f2fc667e10ecb10ed04ecd63148d8a8f001695",
     "size": 601953
    },
-   "assets/manifold-Dfr9GIRP.js": {
-    "sha256": "fce9b0068f6cfaef58ef20f03560232dc4779d9e9001dc65d26d748df206f66a",
+   "assets/manifold-D5BaHyeX.js": {
+    "sha256": "94a5376b472526c585c3f954c54ceda669e1fa727a23aafcf0549710b78ff20d",
     "size": 46577
    },
    "assets/manifold-DloR7K4w.js": {
     "sha256": "67537f6bf9311166a9501f30875648d2f215ddd9154705c0921c0c6f05eb960a",
     "size": 82
    },
-   "assets/opentype-DL7sCc9r.js": {
-    "sha256": "85384b42f0039e917abad966cc227d4bb551cbb99c8f9ba75a7ee4852312bf55",
+   "assets/opentype-BibOWc_N.js": {
+    "sha256": "4800d2469d58cab27ad0ff58df5cf2979e724038545efa4a542ef9bd8055df70",
     "size": 240585
    },
    "assets/ort-wasm-simd-threaded-qh98TCA_.wasm": {
@@ -268,21 +265,21 @@
     "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
     "size": 20260
    },
-   "assets/web-BUlcqQb9.js": {
-    "sha256": "f31493af41f5a94ea70a7d772299558568b1aa339672411e975f1d539848ecfb",
+   "assets/web-BjN2e6qd.js": {
+    "sha256": "fc9e30567e27bf34756d629eca3601686620cda72952c0ba5b2c9f4fc76755cf",
     "size": 8438
    },
-   "assets/web-Doyq0ml-.js": {
-    "sha256": "96f4402ecafce86f320bcdc8ea2281d9e6e91f62655b76cf7b64bdfa38f74dc0",
+   "assets/web-PGV3zUi1.js": {
+    "sha256": "4baaa3ec4b60a9918f9f1ff2cd2d54bbb8093b6f86699c0747a902de17e10610",
     "size": 365
+   },
+   "assets/__vite-browser-external-CcNdUvfZ.js": {
+    "sha256": "248ec472470951c3d0b0e656616b9d8cdba58d8a0ebec44fc9e19ac344fe91f0",
+    "size": 92
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
     "sha256": "f53e17ab36a85348abc921608c777fad797736945733bf9adeda2a1562c5fc3f",
     "size": 112
-   },
-   "assets/__vite-browser-external-kaHS9GgV.js": {
-    "sha256": "5937b44ca97010eb1c419f6e04ac89925b5202960ec0bd35af572b81be975059",
-    "size": 92
    },
    "demos/boat.vertexa": {
     "sha256": "c2c8b390ee6a874e470cc7ff27b8894e65bf5bd45e9c23ac8ddc7ae1ff39998b",
@@ -481,12 +478,12 @@
     "size": 26776
    },
    "guide/guide.json": {
-    "sha256": "6551ea3199af610ad3a1d23ba840a8b520c299f8cd550f442d5214f82def9bce",
-    "size": 18415
+    "sha256": "70ae52153a4a80e50228461a89ac8fa7edfe4b9bc298e4f563be7289648e8bb4",
+    "size": 21489
    },
    "guide/guide.pdf": {
-    "sha256": "89b892b69038041dc89388d6add16f37f1c1e74c2732d89407e6c302b8fb0b75",
-    "size": 2914755
+    "sha256": "a658998f5e5d1accd6cdfe22e9f7d61ada93edecb2633a16ff7e74df89467ed8",
+    "size": 2997277
    },
    "guide/hills.webp": {
     "sha256": "1f04281d7bcaa77d66c7932b08cd45d437dc864be0fc6425714914c8a9a9ec90",
@@ -531,6 +528,10 @@
    "guide/round.webp": {
     "sha256": "e6a448faf610d9479f87867d25d06338a3bd4989296de70ce8a03b0f881a4a2a",
     "size": 23212
+   },
+   "guide/sculpt.webp": {
+    "sha256": "80e08df4eed7fb1cccc1851ce0873ab70ce66325fd462ae2e245b121e5fa82c2",
+    "size": 31376
    },
    "guide/shapes.webp": {
     "sha256": "ec3cbe255213dcfbd035614837389ba3dc6aec9c3696247ab0b4c518255d0ee5",
@@ -585,7 +586,7 @@
     "size": 84044
    },
    "index.html": {
-    "sha256": "90dc03c4a5ec243e8e6861836536a301e326085283e8fd59446be48f81a504b1",
+    "sha256": "0aa13347ea523a0466934186118209718fe102282c9df3a01f9c6b6e3e2fff87",
     "size": 13140
    },
    "libs/basis/basis_transcoder.js": {
@@ -635,8 +636,8 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.50/Vertexa3DPro-1.0.50.apk",
-  "size": 22977741,
-  "sha256": "183c25ce201bef4dcd7004f9da6eabfbeadd0af4231f1af739ab575879f5b643"
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.51/Vertexa3DPro-1.0.51.apk",
+  "size": 23105534,
+  "sha256": "4920c1602d0d24d7fa74ab0b73559199721d6266817b0910afc8b5ad259b8090"
  }
 }

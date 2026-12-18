@@ -6,6 +6,7 @@ Download the newest version from [Releases](https://github.com/DroneDirector/Lum
 
 - **Android:** `Vertexa3DPro-<version>.apk`
 - **Windows:** `Vertexa3DPro-Setup-<version>.exe` (updates itself), or `Vertexa3DPro-Portable-<version>.exe` (no installation)
+- **Guide book (PDF):** `Vertexa3DPro-Guide-<version>.pdf`, the same guide that is built into the app
 
 The app looks for updates here by itself. This project holds only the finished app, not its source code.
 

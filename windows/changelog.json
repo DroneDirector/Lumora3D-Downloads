@@ -1,5 +1,18 @@
 [
   {
+    "version": "1.0.51",
+    "date": "2026-12-18",
+    "items": [
+      "Spin an outline: turn half an outline around an axis for vases, bottles and wheels",
+      "Repeat in a row or circle: many copies at once, along X, Y or Z or around a circle",
+      "Hollow out: an even wall inside, outside or half and half, with open faces where you want them",
+      "Fewer triangles: lighter models with the same look, keeping textures, colours, bones and shape keys",
+      "Lay out and bake textures: a new flat layout and one baked picture per part, 512 to 4096 pixels, or a second layout for light maps",
+      "Sculpting: brushes that raise, inflate, smooth, flatten, pinch and grab, with Shift for the opposite and the same on both sides if you like",
+      "Guide book: three new chapters about these tools, also in the PDF"
+    ]
+  },
+  {
     "version": "1.0.50",
     "date": "2026-12-17",
     "items": [

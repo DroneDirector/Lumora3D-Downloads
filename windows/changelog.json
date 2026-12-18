@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.0.54",
+    "date": "2026-12-18",
+    "items": [
+      "The X, Y and Z arrows are much longer and always reach past the part, with a wider grab band, so dragging an arrow no longer catches the model by mistake",
+      "Much clearer hovering: parts get a yellow outline and their name, and points, edges, faces and arrows under the pointer light up bold yellow with a small label saying what a click will take"
+    ]
+  },
+  {
     "version": "1.0.53",
     "date": "2026-12-18",
     "items": [

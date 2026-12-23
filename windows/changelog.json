@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.56",
+    "date": "2026-12-23",
+    "items": [
+      "New AR button (with a small cube) in the top bar: show the model in your room through the camera",
+      "Android: place the model on the floor or a table, move, turn and size it with your fingers, back to real size with one tap",
+      "PC: AR with the webcam, with Mirror and Picture, or send the model over Wi-Fi to your phone or tablet with a QR code",
+      "Guide: new chapter AR: the model in your room"
+    ]
+  },
+  {
     "version": "1.0.55",
     "date": "2026-12-18",
     "items": [

@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.0.57",
+    "date": "2026-12-23",
+    "items": [
+      "Updates on Android no longer stop at \"GitHub 403\": when GitHub refuses, the app looks for and downloads the update from a backup server, and at home also from your own NAS",
+      "If an update still cannot be found or downloaded, the message now names each server and why it failed",
+      "Guide: the Updates row explains the backup servers"
+    ]
+  },
+  {
     "version": "1.0.56",
     "date": "2026-12-23",
     "items": [

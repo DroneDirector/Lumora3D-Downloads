@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.0.60",
+    "date": "2026-12-24",
+    "items": [
+      "Android: “Restart & update” now really installs the update: the app no longer closes before Android's install window has the new version",
+      "After you allow “Install unknown apps”, the update carries on by itself"
+    ]
+  },
+  {
     "version": "1.0.59",
     "date": "2026-12-24",
     "items": [

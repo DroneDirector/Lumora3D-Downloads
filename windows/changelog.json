@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.0.58",
+    "date": "2026-12-24",
+    "items": [
+      "AR on Android: tapping the floor now places the model anywhere on the floor, not only inside the small blue patch; it also works on surfaces the camera measures and, if needed, as a guess in front of you",
+      "AR: Place again and Real size now say what they do, also before the model is placed, and a tap that finds no floor tells you what to do",
+      "Guide: the AR chapter explains placing in more detail"
+    ]
+  },
+  {
     "version": "1.0.57",
     "date": "2026-12-23",
     "items": [

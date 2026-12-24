@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.0.59",
+    "date": "2026-12-24",
+    "items": [
+      "New app icon: the glass gem from the start screen, on Android, Windows and in the downloads",
+      "The logo in the top bar and the picture Android shows while the app starts are the same gem"
+    ]
+  },
+  {
     "version": "1.0.58",
     "date": "2026-12-24",
     "items": [

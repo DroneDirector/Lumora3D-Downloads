@@ -1,9 +1,17 @@
 {
- "version": "1.0.58",
- "nativeVersion": "1.0.58",
+ "version": "1.0.59",
+ "nativeVersion": "1.0.59",
  "date": "2026-12-24",
  "notes": "",
  "changes": [
+  {
+   "version": "1.0.59",
+   "date": "2026-12-24",
+   "items": [
+    "New app icon: the glass gem from the start screen, on Android, Windows and in the downloads",
+    "The logo in the top bar and the picture Android shows while the app starts are the same gem"
+   ]
+  },
   {
    "version": "1.0.58",
    "date": "2026-12-24",
@@ -132,29 +140,13 @@
     "Drawing: flat drawings with sizes as PDF at true size or any scale, and as DXF for laser cutters and other programs",
     "Sizes can be typed with the unit written out, such as 1 inch, 2 feet or 3 meters"
    ]
-  },
-  {
-   "version": "1.0.47",
-   "date": "2026-12-17",
-   "items": [
-    "Paint with textures: Pick a texture opens the built-in file explorer. Stretch, fill, whole picture, repeat or the model's own UV, wrapped automatically, on each face, as a box or around, with size, width, height, turn, position and mirror",
-    "The start button for a new model is now called Create model",
-    "Sharper thin lines, and the lower quality levels now really use less graphics memory, also right after starting",
-    "Materials menu: a pull-down at the top right, only there while Paint is chosen. Specular colour, bump, normal, detail, roughness, metalness, ambient occlusion, glow, see-through and clear coat, each as a value, a colour or a texture, and ready-made materials",
-    "The painted textures are saved in projects and exported in their original size",
-    "The creation menu on the left always stays. The button of the pull-out panel now sits on its right side, and the button at the top right hides and shows the pull-out panels only",
-    "Four views: the colours and all other tool options stay in view, and can be made small",
-    "The floor grid grows by itself so it is always larger than what you build. View, Grid size sets a size from 10 cm upwards",
-    "Pick a colour takes over the whole look of a part, with its textures",
-    "Repaired: sending crash reports by itself had stopped working"
-   ]
   }
  ],
  "web": {
-  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.58/android/web/",
+  "base": "https://raw.githubusercontent.com/DroneDirector/Lumora3D-Downloads/v1.0.59/android/web/",
   "files": {
-   "assets/ar-CWB_Vlul.js": {
-    "sha256": "608eb68ee1664e2ec3a90c4388d90137721750aead402f33b2547df5b288b2df",
+   "assets/ar-BFsrMtnQ.js": {
+    "sha256": "89826b4e8cd949f06988cf5d5eb4669b004ccb2c16428daecb3dc18ecede901d",
     "size": 35022
    },
    "assets/arcWorker-jEJ_HWvW.js": {
@@ -193,24 +185,24 @@
     "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
     "size": 58456
    },
-   "assets/esm-x2RzV_xt.js": {
-    "sha256": "cfa09d440a4afa19d9daf0650fcaf555b92196d4329e1840b23d7d1bec498e0b",
+   "assets/esm-BcQeoB1l.js": {
+    "sha256": "059f1b05e09aa2b8393740723538ad9edb3920e9f4c1f08f3c02329d2f6726e9",
     "size": 336
    },
-   "assets/index-BJhiBEbF.css": {
-    "sha256": "c9d7e6c85e71ef9793dde50cb58d6768e10597353192e0177f7c77ac96516c34",
-    "size": 95083
+   "assets/index-CuS-9umM.js": {
+    "sha256": "538a16bbbbfa92f5ec16c66430729bbc5eb5404dbed2b428f9e987bff776c698",
+    "size": 2833312
    },
-   "assets/index-CB5wyOSi.js": {
-    "sha256": "dac740a19412f96ca0ad658296f634c98d571f81c19c18a70ccc6f1a5226575b",
-    "size": 2833073
+   "assets/index-DNqFztTA.css": {
+    "sha256": "287aa7e4896cd09bd804afb6238a93fe1357613f0d0ff812005aa83a2c20e7d8",
+    "size": 94903
    },
    "assets/libarchive-DxGirPmi.wasm": {
     "sha256": "8a66066ed3ea1e6db0469ec752d8fca888a6bf737c6cff21fdbcb62241a72424",
     "size": 1002547
    },
-   "assets/manifold-BA-qb6ik.js": {
-    "sha256": "b6b1c8a7151957f9f903ba5c33f1c5021a0a607fb02bb165195d894d2237251c",
+   "assets/manifold-4K9xPcmq.js": {
+    "sha256": "c256eec301ee474e1e283a907326705c469baa72a364cefd515705025ece0eba",
     "size": 46582
    },
    "assets/manifold-BjgfFrW-.wasm": {
@@ -221,8 +213,8 @@
     "sha256": "67537f6bf9311166a9501f30875648d2f215ddd9154705c0921c0c6f05eb960a",
     "size": 82
    },
-   "assets/opentype-CaCXRVo1.js": {
-    "sha256": "c1c08384e31cfb60daee6a494b384df0bd43165fc51a01555909df11b77437b5",
+   "assets/opentype-DzPwCEQJ.js": {
+    "sha256": "44d00f2fd35af15c19766ba6a7078452134a8484e44d781dbfefc6301b5937c3",
     "size": 240585
    },
    "assets/ort-wasm-simd-threaded-qh98TCA_.wasm": {
@@ -253,21 +245,21 @@
     "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
     "size": 20260
    },
-   "assets/web-BvO2yO2k.js": {
-    "sha256": "8ca3097ab7f3f8e871a01002d0dbbf1b2d4846f3f69c40f266431d27c8f8e651",
+   "assets/web-DWUT4Zin.js": {
+    "sha256": "8b2feb6b263679ddafbdf0e3b4d77dd437b86e5ace796d712997805110466324",
     "size": 365
    },
-   "assets/web-C9f18VJ-.js": {
-    "sha256": "4712cbc16f6bce7727367a478fe40cb34ea1f2f453fc81e848ee0b6095fc98c4",
+   "assets/web-TCzV_IGs.js": {
+    "sha256": "f1125fd8bcf1dcc60a4106286d4d8452d14af7e6a187394a8a23aa98a263fc01",
     "size": 8438
+   },
+   "assets/__vite-browser-external-BSnRYb2a.js": {
+    "sha256": "991ecf54a2868fd45834dd934d14f84099bbee00e72deac6d015a40234f57837",
+    "size": 92
    },
    "assets/__vite-browser-external-DFDygk8a.js": {
     "sha256": "f53e17ab36a85348abc921608c777fad797736945733bf9adeda2a1562c5fc3f",
     "size": 112
-   },
-   "assets/__vite-browser-external-DzcDInOc.js": {
-    "sha256": "38745ee019cc7f57b7a1bbce6c09ff2b09ae9aa834812816015ae5060cb1fedf",
-    "size": 92
    },
    "demos/boat.vertexa": {
     "sha256": "c2c8b390ee6a874e470cc7ff27b8894e65bf5bd45e9c23ac8ddc7ae1ff39998b",
@@ -478,7 +470,7 @@
     "size": 27539
    },
    "guide/guide.pdf": {
-    "sha256": "75b52cb665e26baebb12f157dff025c4129847550b5b77ad7a265d3b4b0cdbca",
+    "sha256": "45ad1bba7649155b3c5f012b6294d01f2f09b3a19f1f052ce4f7fc486fab405b",
     "size": 3631385
    },
    "guide/hills.webp": {
@@ -586,12 +578,16 @@
     "size": 19102
    },
    "icon-512.png": {
-    "sha256": "52371dc9634aab0a37ed9455b4296b6ae687b6bfccc59b433fa735a4c09df2ec",
-    "size": 84044
+    "sha256": "8fcd143f6f45424d0f02dda9aca187094e1635d1065d1fddb8896bddd338c802",
+    "size": 218712
+   },
+   "icon.png": {
+    "sha256": "8fcd143f6f45424d0f02dda9aca187094e1635d1065d1fddb8896bddd338c802",
+    "size": 218712
    },
    "index.html": {
-    "sha256": "ba614d36fabc6d13033f525bedf3d0c28d08ee9987c88ed44eba3c00e7ea3bcd",
-    "size": 13624
+    "sha256": "65711d5f738be44a177577b6c4ce70134611290dbc97e3fcb05f4e33a2ebcb13",
+    "size": 13470
    },
    "libs/basis/basis_transcoder.js": {
     "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
@@ -633,6 +629,10 @@
     "sha256": "839850a67c93f6b26d3cc038a45bd8289e3cfdf15531e69339e8eb1282b4eb76",
     "size": 1395
    },
+   "logo.png": {
+    "sha256": "967379ff447dbc646ae55d42d5bbf164dc082b99b46ed04bb0e71f3a3972a887",
+    "size": 81878
+   },
    "THIRD-PARTY-LICENSES.txt": {
     "sha256": "01f4fa523a85fcc18961765b959a63ed2be02352b273ee10d78ebc2c4e63ab49",
     "size": 228610
@@ -640,9 +640,9 @@
   }
  },
  "apk": {
-  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.58/Vertexa3DPro-1.0.58.apk",
-  "size": 24759891,
-  "sha256": "a58c1d2f5df3a1fd7449f555059f5b06aa40c56768078af33aab1b0b669a7697",
+  "url": "https://github.com/DroneDirector/Lumora3D-Downloads/releases/download/v1.0.59/Vertexa3DPro-1.0.59.apk",
+  "size": 29732011,
+  "sha256": "6459911cf787068dd660d84e596c9b2154d9f1835f61ffb5950037fb1dc8df7a",
   "parts": [
    "apk/part00",
    "apk/part01"
